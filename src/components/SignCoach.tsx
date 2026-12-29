@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Camera, Check, RefreshCw, Square, Video, X } from 'lucide-react';
-import { IRIS, translateClip } from '../lib/signspeak';
+import { translateClip } from '../lib/signspeak';
 import type { Translation } from '../lib/signspeak';
 import { SIGN_CAMERA } from '../lib/signspeak-live';
 import { withDuration } from '../lib/webm';
@@ -81,7 +81,7 @@ export default function SignCoach() {
     const ac = new AbortController();
     abort.current = ac;
     try {
-      const t = await translateClip(clip, IRIS.practice, ac.signal);
+      const t = await translateClip(clip, ac.signal);
       if (!t.text) {
         setErr('IRIS 5 could not see any signing. Step back so both hands are in view, then try again.');
         setPhase('ready');
@@ -195,7 +195,7 @@ export default function SignCoach() {
           <p className="hint" style={{ marginBottom: 0 }}>This checks which key words were understood. It does not grade your grammar or facial expression.</p>
         </section>
       )}
-      <p className="hint" style={{ margin: 0 }}>In this mode your recording is sent to Sign-Speak to be read. EdeafyX does not keep it. The other Lab modes stay on your device.</p>
+      <p className="hint" style={{ margin: 0 }}>In this mode your recording goes through EdeafyX to Sign-Speak to be read. EdeafyX does not keep it. The other Lab modes stay on your device.</p>
     </div>
   );
 }

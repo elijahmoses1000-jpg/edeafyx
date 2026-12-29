@@ -37,7 +37,11 @@ Fingerspelling runs on the device: the Sign Lab follows 21 points on the hand an
 
 ## Sign-Speak in the app
 
-The Bridge and the Sign Lab have a "Sign-Speak API activity" panel. It lists each call with its status, time and request id.
+The API key is an encrypted secret on the server. It is never in the page or in this repository.
+
+* The browser asks the server for one job at a time, such as "sign this sentence". The server builds the request, checks it and applies limits.
+* For a live call the server returns a client secret that opens one call and expires in a minute. The live camera and microphone then go straight from the browser to Sign-Speak.
+* Practice clips and caption videos pass through the server on the way. Caption videos are held in parts only while they are sent, then deleted.
 
 ## Where IRIS 5 fits
 
@@ -59,7 +63,7 @@ The Bridge and the Sign Lab have a "Sign-Speak API activity" panel. It lists eac
 | `POST` `GET` `DELETE /files` | Uploads for captions, deleted when the captions are ready |
 | `POST /feedback` | "Fix this" sends the signer's correction to Sign-Speak |
 
-There is no Sign-Speak SDK for JavaScript yet, so the two clients are written here: [`src/lib/signspeak.ts`](src/lib/signspeak.ts) for REST and [`src/lib/signspeak-live.ts`](src/lib/signspeak-live.ts) for WebRTC.
+The code is in three files: [`backend/signspeak.ts`](backend/signspeak.ts) holds the key and calls the API, [`src/lib/signspeak.ts`](src/lib/signspeak.ts) asks the server for jobs, and [`src/lib/signspeak-live.ts`](src/lib/signspeak-live.ts) runs the WebRTC call.
 
 ## How a conversation runs
 
@@ -88,16 +92,22 @@ The first commit is EdeafyX as it was on 26 September 2026: courses, a sign dict
 
 ## Run it
 
-You need Node 20.19 or newer and a Sign-Speak **publishable** key (`s8k_pk_...`) from [app.sign-speak.com](https://app.sign-speak.com).
+You need Node 20.19 or newer.
 
 ```bash
 npm install
-cp signspeak.example.json public/signspeak.json   # then put your key in it
-npm run dev:local                                  # http://127.0.0.1:5199
-node scripts/verify-signspeak.mjs                  # signs a sentence, reads it back with IRIS 5
+npm run dev:local   # http://127.0.0.1:5199, uses the live server, so no key is needed
 ```
 
-`dev:local` uses a small stand-in for the AppDeploy client ([`dev/appdeploy-client.ts`](dev/appdeploy-client.ts)) and reads courses from the live site. Sign in only works on the deployed site. `public/signspeak.json` is ignored by git, and the app refuses any key that is not publishable.
+`dev:local` uses a small stand-in for the AppDeploy client ([`dev/appdeploy-client.ts`](dev/appdeploy-client.ts)) and uses the live server. Sign in only works on the deployed site.
+
+To check the Sign-Speak loop with your own key from [app.sign-speak.com](https://app.sign-speak.com), put `SIGNSPEAK_API_KEY=your-key` in a file called `.env`, which git ignores, then run:
+
+```bash
+node --env-file=.env scripts/verify-signspeak.mjs   # signs a sentence, reads it back with IRIS 5
+```
+
+To deploy your own copy on AppDeploy, add `SIGNSPEAK_API_KEY` as an app secret.
 
 ## Layout
 

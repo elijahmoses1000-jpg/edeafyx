@@ -916,4 +916,3 @@ html[data-contrast='high'] .skel { background: #ddd; animation: none; }
 .cue-list li { display: grid; grid-template-columns: auto 1fr; gap: 14px; padding: 10px 12px; border-radius: 12px; }
 .cue-list li.on { background: var(--violet-wash); }
 .cue-list p { margin: 0 0 2px; font-size: 1.1rem; font-weight: 700; }
-.api-activity td { font-size: 0.85rem; }

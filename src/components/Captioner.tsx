@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Captions, Download, Upload } from 'lucide-react';
-import { captionVideo } from '../lib/signspeak';
+import { MAX_VIDEO_MB, captionVideo } from '../lib/signspeak';
 import type { Segment } from '../lib/signspeak';
 import { errMsg } from '../lib/util';
 import FixLine from './FixLine';
 
-const MAX_MB = 300;
+const MAX_MB = MAX_VIDEO_MB;
 
 function stamp(s: number, comma: boolean): string {
   const ms = Math.round(s * 1000);
@@ -99,7 +99,7 @@ export default function Captioner() {
         )}
         {file && <button className="btn btn-primary" onClick={run} disabled={!!stage}><Captions size={18} aria-hidden="true" /> {stage ? STAGES[stage] : 'Write the captions'}</button>}
         {err && <p className="alert alert-danger" role="alert">{err}</p>}
-        <p className="hint" style={{ margin: 0 }}>The video goes to Sign-Speak to be read and is deleted from there when the captions are ready. Only upload people who agreed to it.</p>
+        <p className="hint" style={{ margin: 0 }}>The video goes through EdeafyX to Sign-Speak to be read, and both delete it when the captions are ready. Only upload people who agreed to it.</p>
       </div>
       <div className="card pad" aria-live="polite">
         <div className="flex flex-wrap gap-2 items-center justify-between">

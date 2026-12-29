@@ -1,4 +1,4 @@
-import { API, ASR_MODEL, BACKDROP, IRIS, SignSpeakError, addCall, call } from './signspeak';
+import { API, SignSpeakError, ask } from './signspeak';
 import type { Segment } from './signspeak';
 
 /*
@@ -41,24 +41,6 @@ interface Minted {
   ice_servers: RTCIceServer[];
 }
 
-function sessionConfig(o: LiveOptions): Record<string, unknown> {
-  const session: Record<string, unknown> = { modalities: o.modalities };
-  if (o.modalities.includes('slr')) {
-    session.slr = {
-      model: IRIS.live,
-      fps: 30, // the default is 15; fast handshapes read better at 30
-      interim: { model: IRIS.interim, rate_hz: 2 },
-      continuous: true,
-      eagerness: 'balanced',
-      sign_activity_detection: { enabled: true, autotrigger: true }
-    };
-  }
-  if (o.modalities.includes('asr')) session.asr = { model: ASR_MODEL };
-  // 900 kbps keeps a minute of signing under 7 MB on mobile data.
-  if (o.modalities.includes('slg')) session.slg = { avatar: o.avatar || 'v2-subject-2', background: 'solid', background_color: BACKDROP, bitrate: 900000, quality: 'fast' };
-  return session;
-}
-
 /** Enough detail for hands and face, and light enough to keep 30 frames a second on a modest phone. */
 export const SIGN_CAMERA: MediaTrackConstraints = { width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30 }, facingMode: 'user' };
 
@@ -77,12 +59,7 @@ export class LiveCall {
 
   async open(): Promise<void> {
     const o = this.o;
-    const recognises = o.modalities.includes('slr');
-    const minted = await call<Minted>('POST', '/realtime/client_secrets', {
-      body: { expires_after_seconds: 60, session: sessionConfig(o) },
-      headers: recognises ? { 'Sign-Speak-Beta': 'slr-continuous, sign-activity-detection' } : {},
-      note: o.modalities.join(' + ')
-    });
+    const minted = await ask<Minted>('post', 'session', { modalities: o.modalities, avatar: o.avatar });
     if (this.closed) return;
     this.secret = minted.client_secret.value;
 
@@ -124,13 +101,11 @@ export class LiveCall {
     };
     await pc.setLocalDescription(await pc.createOffer());
 
-    const t0 = performance.now();
     const res = await fetch(API + '/realtime/calls', {
       method: 'POST',
       headers: { Authorization: 'Bearer ' + this.secret, 'Content-Type': 'application/sdp' },
       body: pc.localDescription!.sdp
     });
-    addCall({ method: 'POST', path: '/realtime/calls', note: 'WebRTC offer', status: String(res.status), ms: Math.round(performance.now() - t0), requestId: res.headers.get('request-id') || '' });
     if (res.status !== 201) {
       const err = ((await res.json().catch(() => ({}))) as { error?: { code?: string } }).error;
       this.close();
@@ -186,7 +161,6 @@ export class LiveCall {
   private hangUp() {
     if (!this.callUrl) return;
     fetch(this.callUrl, { method: 'DELETE', headers: { Authorization: 'Bearer ' + this.secret }, keepalive: true }).catch(() => undefined);
-    addCall({ method: 'DELETE', path: '/realtime/calls/{id}', note: 'hang up', status: 'sent', ms: 0, requestId: '' });
     this.callUrl = '';
   }
 

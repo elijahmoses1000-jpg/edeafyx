@@ -1,14 +1,13 @@
 /*
  * Proof that the Sign-Speak loop works with your key.
- *   node scripts/verify-signspeak.mjs
+ *   node --env-file=.env scripts/verify-signspeak.mjs
  * It signs a sentence with an avatar, gives that video to all four IRIS 5 models, and prints
  * what each one read, with its confidence, time and request id. It costs a few seconds of credit.
  */
-import { readFile } from 'node:fs/promises';
-
 const API = 'https://api.sign-speak.com/v1';
-const { publishableKey } = JSON.parse(await readFile(new URL('../public/signspeak.json', import.meta.url), 'utf8'));
-const headers = { Authorization: 'Bearer ' + publishableKey, 'Content-Type': 'application/json' };
+const key = process.env.SIGNSPEAK_API_KEY;
+if (!key) throw new Error('Put SIGNSPEAK_API_KEY=your-key in a file called .env first. Git ignores it.');
+const headers = { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' };
 const text = process.argv[2] || 'I have an appointment with the doctor today.';
 
 async function job(path, body) {

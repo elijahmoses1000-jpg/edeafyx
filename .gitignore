@@ -1,5 +1,5 @@
 node_modules
 dist
+# .env holds SIGNSPEAK_API_KEY for the check script. The live key is an AppDeploy secret.
 .env*
-# Holds your Sign-Speak publishable key. Copy signspeak.example.json here.
 public/signspeak.json

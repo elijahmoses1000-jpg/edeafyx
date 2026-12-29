@@ -7,7 +7,6 @@ import { LiveCall, SIGN_CAMERA } from '../lib/signspeak-live';
 import type { LiveEvent } from '../lib/signspeak-live';
 import { errMsg } from '../lib/util';
 import { SignerPick, savedSigner } from '../components/AslPlayer';
-import ApiActivity from '../components/ApiActivity';
 import Captioner from '../components/Captioner';
 import FixLine from '../components/FixLine';
 
@@ -50,7 +49,6 @@ export default function Bridge() {
         <button role="tab" aria-selected={tab === 'captions'} className={'btn btn-sm ' + (tab === 'captions' ? 'btn-primary' : 'btn-ghost')} onClick={() => setParams({ tab: 'captions' })}>Caption a signed video</button>
       </div>
       <div className="mt-6">{tab === 'live' ? <Conversation /> : <Captioner />}</div>
-      <div className="mt-6"><ApiActivity /></div>
     </div>
   );
 }

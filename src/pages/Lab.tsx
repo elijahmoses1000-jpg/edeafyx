@@ -7,7 +7,6 @@ import type { Guess, HandLandmarker, Point } from '../lib/handpose';
 import { useSession } from '../lib/session';
 import HandShape from '../components/HandShape';
 import SignCoach from '../components/SignCoach';
-import ApiActivity from '../components/ApiActivity';
 
 type Mode = 'sentence' | 'spell' | 'phrase' | 'practice' | 'alphabet';
 
@@ -322,10 +321,7 @@ export default function Lab() {
       </div>
 
       {mode === 'sentence' ? (
-        <>
-          <SignCoach />
-          <div className="mt-6"><ApiActivity /></div>
-        </>
+        <SignCoach />
       ) : mode === 'alphabet' ? (
         <div className="mt-6 lab-grid">
           <div className="stage pad-lg flex flex-col items-center">

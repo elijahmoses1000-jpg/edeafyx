@@ -1,20 +1,41 @@
 # EdeafyX
 
-EdeafyX is a free web app where Deaf and hard of hearing people learn, and talk with hearing people. A Deaf person signs and the phone speaks. A hearing person speaks and an ASL signer signs it back.
+EdeafyX is a free web app where Deaf and hard of hearing people learn, talk with hearing people, book interpreters, meet each other and get answers in their own language. On the Bridge, a Deaf person signs and the phone speaks. A hearing person speaks and an ASL signer signs it back.
 
-Live app: https://edeafyx-05h21i.v2.appdeploy.ai/ (no account needed for anything below)
+Live app: https://edeafyx-05h21i.v2.appdeploy.ai/
 
-Built for the Sign-Speak IRIS 5 Hackathon on the Sign-Speak API.
+We are presently engaging a Deaf community of over 3,000 people.
 
-## Try it
+Built by VerionX. The live signing runs on Sign-Speak and its IRIS 5 models, and was made for the Sign-Speak IRIS 5 Hackathon.
 
-| What | Where |
-| --- | --- |
-| Live conversation in ASL and speech | [`/#/bridge`](https://edeafyx-05h21i.v2.appdeploy.ai/#/bridge) |
-| Captions for a signed video (VTT and SRT) | [`/#/bridge?tab=captions`](https://edeafyx-05h21i.v2.appdeploy.ai/#/bridge?tab=captions) |
-| Practise a full sentence | [`/#/lab`](https://edeafyx-05h21i.v2.appdeploy.ai/#/lab), then Full sentences |
-| Any course page signed in ASL | [`/#/courses`](https://edeafyx-05h21i.v2.appdeploy.ai/#/courses), open one, then Watch in ASL |
-| Any language to ASL video | [`/#/talk`](https://edeafyx-05h21i.v2.appdeploy.ai/#/talk), then Any language to signs |
+## What EdeafyX does
+
+| Section | What you can do there | Account |
+| --- | --- | --- |
+| [Bridge](https://edeafyx-05h21i.v2.appdeploy.ai/#/bridge) | Hold a live two-way conversation. Signing becomes English text and a voice. Speech becomes captions and a signing avatar | No |
+| [Video captions](https://edeafyx-05h21i.v2.appdeploy.ai/#/bridge?tab=captions) | Upload a signed video, get timed English captions, fix any line, download VTT or SRT | No |
+| [Courses](https://edeafyx-05h21i.v2.appdeploy.ai/#/courses) | Search 1,003 free courses, from reading and sign language to coding, business and rights. Course pages and lessons can be watched in ASL. Each course has a check after every module and a certificate | To enrol |
+| [Signs](https://edeafyx-05h21i.v2.appdeploy.ai/#/signs) | Look up 1,999 words. A digital signer shows the sign on repeat, or fingerspells the word when it has no full sign | No |
+| [Sign Lab](https://edeafyx-05h21i.v2.appdeploy.ai/#/lab) | Fingerspell to your camera, take letter challenges and phrase drills, learn the alphabet, and practise full sentences that IRIS 5 checks | No |
+| [Talk](https://edeafyx-05h21i.v2.appdeploy.ai/#/talk) | Read live captions, type and have it spoken, turn text into signs, or write in any language and get an ASL video | No |
+| [Community](https://edeafyx-05h21i.v2.appdeploy.ai/#/community) | Read posts by topic. Post, reply and like. Three reports hide a post until a moderator checks it | To post |
+| [Interpreters](https://edeafyx-05h21i.v2.appdeploy.ai/#/interpreters) | Find an interpreter by city, sign language, specialty, hourly rate, and remote or on site. Send a booking request | To book |
+| [My space](https://edeafyx-05h21i.v2.appdeploy.ai/#/dashboard) | See your courses, progress, certificates and bookings in one place, with daily quests, streaks and badges | Yes |
+| [DX](https://edeafyx-05h21i.v2.appdeploy.ai/#/dx) | Ask the Deaf access assistant in English, Yoruba, Hausa, Igbo, Pidgin, French or any language. It finds courses, explains rights and points to the right page | No |
+| [Access settings](https://edeafyx-05h21i.v2.appdeploy.ai/#/access) | Change text size, contrast, signer size, captions, motion and visual alerts | No |
+
+### Who it is for
+
+* **Learners** take courses, practise signing, earn certificates and book interpreters.
+* **Interpreters** list their languages, city and hourly rate. Organizations and learners send booking requests, and the interpreter accepts or declines each one.
+* **Organizations** publish courses, run cohorts with waitlists, post announcements and see reports on learning gains.
+* **Families, nurses, teachers and employers** learn to sign, and use the Bridge when no interpreter is there.
+
+### On the device and on the server
+
+Fingerspelling runs on the device: the Sign Lab follows 21 points on the hand and reads 24 static ASL letters, and that video is not uploaded. Live signing on the Bridge goes from the browser straight to Sign-Speak. EdeafyX does not receive or record it.
+
+## Sign-Speak in the app
 
 The Bridge and the Sign Lab have a "Sign-Speak API activity" panel. It lists each call with its status, time and request id.
 
@@ -63,7 +84,7 @@ Decisions worth knowing:
 
 ## What was built in the submission period
 
-The first commit is EdeafyX as it was on 26 September 2026: courses, a sign dictionary, fingerspelling on the device, Talk and the community. The second commit is the Sign-Speak work. `git diff` between them shows exactly what is new.
+The first commit is EdeafyX as it was on 26 September 2026: courses, a sign dictionary, fingerspelling on the device, Talk and the community. The second commit is the Sign-Speak work. `git diff` between them shows exactly what is new. Later commits are small fixes.
 
 ## Run it
 
@@ -86,7 +107,8 @@ src/components/SignCoach.tsx  sentence practice
 src/components/AslPlayer.tsx  signs any text, one sentence at a time
 src/components/Captioner.tsx  VTT and SRT captions
 src/lib/                      Sign-Speak clients, meaning check, sign data
-backend/                      AppDeploy routes: courses, community, translation, signed clip index
+src/pages/                    one file per section: Courses, Dictionary, Lab, Talk, Community, Interpreters, Dashboard, DXPage
+backend/                      AppDeploy routes: courses, community, bookings, DX, translation, signed clip index
 tests/tests.json              browser tests that run on each deploy
 ```
 
@@ -94,4 +116,4 @@ The app is React 19, Vite and Tailwind, hosted on AppDeploy.
 
 ## Limits
 
-IRIS 5 and the avatars work in American Sign Language and English. They make mistakes. EdeafyX tells people to use a qualified interpreter for health, legal and money matters.
+IRIS 5 and the avatars work in American Sign Language and English. They make mistakes. EdeafyX tells people to use a qualified interpreter for health, legal and money matters. DX gives general information, not medical, legal or money advice.

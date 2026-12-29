@@ -88,7 +88,7 @@ Decisions worth knowing:
 
 ## What was built in the submission period
 
-The first commit is EdeafyX as it was on 26 September 2026: courses, a sign dictionary, fingerspelling on the device, Talk and the community. The second commit is the Sign-Speak work. `git diff` between them shows exactly what is new. Later commits are small fixes.
+The first commit is EdeafyX as it was on 26 September 2026: courses, a sign dictionary, fingerspelling on the device, Talk and the community. The second commit is the Sign-Speak work. `git diff` between them shows exactly what is new. Later commits move the API key to the server, fix small layout faults and improve this page.
 
 ## Run it
 
@@ -118,7 +118,7 @@ src/components/AslPlayer.tsx  signs any text, one sentence at a time
 src/components/Captioner.tsx  VTT and SRT captions
 src/lib/                      Sign-Speak clients, meaning check, sign data
 src/pages/                    one file per section: Courses, Dictionary, Lab, Talk, Community, Interpreters, Dashboard, DXPage
-backend/                      AppDeploy routes: courses, community, bookings, DX, translation, signed clip index
+backend/                      AppDeploy routes: courses, community, bookings, DX, translation, and the Sign-Speak key and calls
 tests/tests.json              browser tests that run on each deploy
 ```
 

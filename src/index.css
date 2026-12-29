@@ -719,7 +719,7 @@ html[data-contrast='high'] .skel { background: #ddd; animation: none; }
 .dx-empty { padding: 4px 2px; }
 .dx-msg { max-width: 88%; padding: 10px 14px; border-radius: 16px; line-height: 1.5; }
 .dx-msg.user { align-self: flex-end; background: var(--violet-ink); color: #fff; border-bottom-right-radius: 6px; }
-.dx-msg.dx { align-self: flex-start; background: var(--card); border: 1px solid var(--line); border-bottom-left-radius: 6px; }
+.dx-msg.dx { position: static; display: block; width: auto; height: auto; box-shadow: none; animation: none; overflow: visible; align-self: flex-start; background: var(--card); border: 1px solid var(--line); border-bottom-left-radius: 6px; }
 .dx-msg.err { border-color: var(--danger); background: var(--danger-wash); color: var(--danger); }
 .dx-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
 .dx-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-right: 2px; }

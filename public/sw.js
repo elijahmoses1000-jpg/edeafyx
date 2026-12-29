@@ -1,6 +1,6 @@
 // EdeafyX service worker: keeps the app shell and brand assets available offline.
 // API calls always go to the network so learners never see stale scores.
-const CACHE = 'edeafyx-v2';
+const CACHE = 'edeafyx-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './brand-mark.webp', './favicon.png', './icons/icon-192.png', './icons/icon-512.webp'];
 
 self.addEventListener('install', (event) => {

@@ -18,6 +18,37 @@
     "expected": "The course page shows the heading \"Digital Skills for Work\", a module named \"Your phone as a work tool\", a \"Final evaluation\" step, a \"What learners say\" section and an enroll button."
   },
   {
+    "name": "Open the Bridge and both of its tools",
+    "viewport": "desktop",
+    "covers": [
+      "Bridge live conversation screen before a call",
+      "caption a signed video screen",
+      "navigation entry for Bridge"
+    ],
+    "description": "Verifies a visitor can reach the two way sign and speech screen and the video captioning screen without an account.",
+    "steps": [
+      "Click Bridge in the main navigation",
+      "Click \"Caption a signed video\""
+    ],
+    "expected": "The heading \"Caption a signed video\" is visible with a \"Choose a video\" button and an empty Captions panel that says captions appear here."
+  },
+  {
+    "name": "Practise a full sentence in the Sign Lab",
+    "viewport": "mobile",
+    "covers": [
+      "Full sentences mode of the Sign Lab",
+      "sentence sets",
+      "ASL player before playback"
+    ],
+    "description": "Verifies the sentence practice mode opens and changes the sentence when another set is chosen.",
+    "steps": [
+      "Tap Lab in the bottom tab bar",
+      "Tap \"Full sentences\"",
+      "Tap \"At the clinic\""
+    ],
+    "expected": "The sentence \"I have an appointment with the doctor today.\" is shown with a \"Watch in ASL\" button and a \"Start camera\" button."
+  },
+  {
     "name": "Open the interpreter marketplace on a phone",
     "viewport": "mobile",
     "covers": [

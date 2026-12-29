@@ -8,6 +8,7 @@ import { prepareSigns } from '../lib/learnSigns';
 import type { LearnProgress } from '../lib/learnSigns';
 import type { SignItem } from '../lib/signer';
 import DigitalSigner from '../components/DigitalSigner';
+import AslPlayer from '../components/AslPlayer';
 import type { Translation } from '../lib/types';
 import { errMsg } from '../lib/util';
 import { useSession } from '../lib/session';
@@ -55,6 +56,8 @@ export default function Talk() {
       <span className="eyebrow">Talk</span>
       <h1 className="page-title">Talk with hearing people</h1>
       <p className="muted" style={{ maxWidth: '64ch' }}>Read speech as live captions, let the app speak your typed words, watch a digital signer turn your sentence into ASL, or translate any language into English and signs.</p>
+
+      <p className="mt-3" style={{ marginBottom: 0 }}><Link to="/bridge" className="font-bold">Do you sign? Open the Bridge for a live conversation in ASL and speech.</Link></p>
 
       <div className="flex gap-2 mt-5 flex-wrap" role="tablist" aria-label="Talk tools">
         {([
@@ -323,6 +326,7 @@ function TextToSigns({ world = false }: { world?: boolean }) {
   const s = useSession();
   const [text, setText] = useState(world ? 'Ẹ káàárọ̀. Ṣé ẹ lè ràn mí lọ́wọ́?' : 'Hello, thank you for your help');
   const [items, setItems] = useState<SignItem[]>([]);
+  const [sentence, setSentence] = useState('');
   const [idx, setIdx] = useState(0);
   const [startAt, setStartAt] = useState(0);
   const [run, setRun] = useState(0);
@@ -379,11 +383,15 @@ function TextToSigns({ world = false }: { world?: boolean }) {
 
   const showResult = (data: Translation) => {
     setResult(data);
+    setSentence(data.english);
     play(data.gloss.length ? data.gloss.join(' ') : data.english);
   };
 
   const build = async () => {
-    if (!world) return play(text);
+    if (!world) {
+      setSentence(text);
+      return play(text);
+    }
     setBusy(true);
     try {
       const { data } = await api.post(s.signedIn ? '/api/translate' : '/api/translate/guest', { text, from: from === WORLD_LANGS[0] ? 'auto' : from });
@@ -504,6 +512,13 @@ function TextToSigns({ world = false }: { world?: boolean }) {
         )}
       </div>
       <div>
+        {sentence && (
+          <section className="mb-6" aria-label="Whole sentence in ASL">
+            <h2 className="section-title">The whole sentence in ASL</h2>
+            <AslPlayer key={sentence} text={sentence} title={sentence} autoPlay />
+          </section>
+        )}
+        {sentence && <h2 className="section-title">Word by word</h2>}
         <DigitalSigner key={run} items={items} playing={playing} speed={speed} startAt={startAt} onIndex={setIdx} onDone={() => setPlaying(false)} label={items.length ? undefined : 'Digital signer waiting for a sentence'} />
         <div className="signer-bar">
           {items.length > 0 && (playing ? (

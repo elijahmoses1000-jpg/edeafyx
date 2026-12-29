@@ -18,6 +18,7 @@ const Studio = lazy(() => import('./pages/Studio'));
 const Manage = lazy(() => import('./pages/Manage'));
 const Dictionary = lazy(() => import('./pages/Dictionary'));
 const Lab = lazy(() => import('./pages/Lab'));
+const Bridge = lazy(() => import('./pages/Bridge'));
 const Talk = lazy(() => import('./pages/Talk'));
 const ProgressPage = lazy(() => import('./pages/Progress'));
 const Community = lazy(() => import('./pages/Community'));
@@ -60,6 +61,7 @@ export default function App() {
               <Route path="/interpreters/:id" element={<InterpreterView />} />
               <Route path="/signs" element={<Dictionary />} />
               <Route path="/lab" element={<Lab />} />
+              <Route path="/bridge" element={<Bridge />} />
               <Route path="/talk" element={<Talk />} />
               <Route path="/progress" element={<ProgressPage />} />
               <Route path="/start" element={<Onboarding />} />

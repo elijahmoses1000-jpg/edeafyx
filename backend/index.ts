@@ -5,6 +5,7 @@ import { moreRoutes } from './routes-more';
 import { assistRoutes } from './assist';
 import { communityRoutes } from './community';
 import { motionRoutes } from './motion';
+import { signSpeakRoutes } from './signspeak';
 
 // Routes live in themed modules so each file stays small and readable.
 export const handler = router({
@@ -14,5 +15,6 @@ export const handler = router({
   ...moreRoutes,
   ...assistRoutes,
   ...communityRoutes,
-  ...motionRoutes
+  ...motionRoutes,
+  ...signSpeakRoutes
 });

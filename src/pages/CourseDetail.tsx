@@ -5,6 +5,7 @@ import { CheckCircle2, Clock, ClipboardCheck, MessageSquare, Award, Users, Star 
 import type { MyEnrollment, PublicCourse } from '../lib/types';
 import { useSession } from '../lib/session';
 import { Loading, Ribbon } from '../components/ui';
+import AslPlayer from '../components/AslPlayer';
 import { coverFor, errMsg, fmtDate, minutes } from '../lib/util';
 
 export default function CourseDetail() {
@@ -108,6 +109,7 @@ export default function CourseDetail() {
         <div>
           <h2 className="section-title">About this course</h2>
           <p style={{ maxWidth: '68ch' }}>{course.detailedDesc}</p>
+          <div className="mt-5"><AslPlayer key={course.id} text={course.detailedDesc} title={'About ' + course.title} /></div>
 
           <h2 className="section-title mt-8">Your path through the course</h2>
           <ol className="card" style={{ listStyle: 'none', padding: 0, margin: 0 }}>

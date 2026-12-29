@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
-import { BookOpen, Hand, LayoutDashboard, SlidersHorizontal, Download, LogOut, X, BookText, HeartHandshake, Users } from 'lucide-react';
+import { BookOpen, Hand, LayoutDashboard, SlidersHorizontal, Download, LogOut, X, HeartHandshake, MessagesSquare, Users } from 'lucide-react';
 import DXLauncher from './DX';
 import InstallHint from './InstallHint';
 import { useSession } from '../lib/session';
@@ -13,6 +13,7 @@ export default function Layout({ children }: { children: ReactNode }) {
   const { canInstall, install } = useInstallPrompt();
 
   const links = [
+    { to: '/bridge', label: 'Bridge' },
     { to: '/courses', label: 'Courses' },
     { to: '/signs', label: 'Signs' },
     { to: '/lab', label: 'Sign Lab' },
@@ -23,7 +24,7 @@ export default function Layout({ children }: { children: ReactNode }) {
   ];
   const tabs = [
     { to: '/courses', label: 'Learn', icon: BookOpen },
-    { to: '/signs', label: 'Signs', icon: BookText },
+    { to: '/bridge', label: 'Bridge', icon: MessagesSquare },
     { to: '/lab', label: 'Lab', icon: Hand },
     { to: '/community', label: 'Community', icon: Users },
     { to: '/interpreters', label: 'Hire', icon: HeartHandshake },
@@ -108,7 +109,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         })}
       </nav>
 
-      <InstallHint />
+      {!/^\/(bridge|lab|learn)/.test(loc.pathname) && <InstallHint />}
       <DXLauncher />
 
       <div className="toasts" aria-live="assertive" role="status">

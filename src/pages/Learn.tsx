@@ -6,6 +6,7 @@ import type { Enrollment, Gates, LearnerCourse, PublicCourse } from '../lib/type
 import { useSession } from '../lib/session';
 import { Loading, Ribbon } from '../components/ui';
 import VideoFrame from '../components/VideoFrame';
+import AslPlayer from '../components/AslPlayer';
 import Quiz from '../components/Quiz';
 import type { QuizResult } from '../components/Quiz';
 import Chat from '../components/Chat';
@@ -239,6 +240,12 @@ export default function Learn() {
     body = (
       <>
         <VideoFrame url={lesson.videoUrl} title={lesson.title} keySigns={lesson.keySigns} caption={cap} />
+        {!lesson.videoUrl && sentences.length > 0 && (
+          <section className="mt-6" aria-label="This lesson in ASL">
+            <h3 className="section-title">This lesson in ASL</h3>
+            <AslPlayer key={lesson.id} text={lesson.transcript} title={lesson.title} line={line} onLine={setLine} />
+          </section>
+        )}
         {sentences.length > 1 && (
           <div className="flex items-center gap-2 mt-3 flex-wrap" style={{ width: 'var(--signer-w)', margin: '12px auto 0' }}>
             <button className="btn btn-ghost btn-sm" onClick={() => setLine((x) => Math.max(0, x - 1))} disabled={line === 0}>

@@ -6,8 +6,10 @@ import { classify, HAND_EDGES, LetterStabilizer, loadHandLandmarker, RECOGNISED 
 import type { Guess, HandLandmarker, Point } from '../lib/handpose';
 import { useSession } from '../lib/session';
 import HandShape from '../components/HandShape';
+import SignCoach from '../components/SignCoach';
+import ApiActivity from '../components/ApiActivity';
 
-type Mode = 'spell' | 'phrase' | 'practice' | 'alphabet';
+type Mode = 'sentence' | 'spell' | 'phrase' | 'practice' | 'alphabet';
 
 /*
  * Phrase drills follow what Google's FSboard dataset shows about real fingerspelling on phones:
@@ -295,12 +297,14 @@ export default function Lab() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <span className="eyebrow">Sign Lab</span>
-          <h1 className="page-title">Fingerspell to your camera</h1>
+          <h1 className="page-title">{mode === 'sentence' ? 'Sign whole sentences' : 'Fingerspell to your camera'}</h1>
           <p className="muted" style={{ maxWidth: '62ch', margin: 0 }}>
-            The Lab tracks 21 points on your hand and reads 24 static ASL letters. J and Z need movement, so learn them from the alphabet guide.
+            {mode === 'sentence'
+              ? 'Watch a sentence in ASL, sign it back, and see which words IRIS 5 understood.'
+              : 'The Lab tracks 21 points on your hand and reads 24 static ASL letters. J and Z need movement, so learn them from the alphabet guide.'}
           </p>
         </div>
-        <p className="chip chip-teal" style={{ whiteSpace: 'normal' }}><ShieldCheck size={16} aria-hidden="true" /> Your video stays on this device. Nothing is recorded or uploaded.</p>
+        {mode !== 'sentence' && <p className="chip chip-teal" style={{ whiteSpace: 'normal' }}><ShieldCheck size={16} aria-hidden="true" /> Your video stays on this device. Nothing is recorded or uploaded.</p>}
       </div>
 
       <div className="flex gap-2 mt-6 flex-wrap" role="tablist" aria-label="Lab modes">
@@ -308,15 +312,21 @@ export default function Lab() {
           ['spell', 'Spell words'],
           ['phrase', 'Phrase drills'],
           ['practice', 'Letter challenge'],
-          ['alphabet', 'Alphabet guide']
+          ['alphabet', 'Alphabet guide'],
+          ['sentence', 'Full sentences']
         ] as [Mode, string][]).map(([k, label]) => (
-          <button key={k} role="tab" aria-selected={mode === k} className={'btn btn-sm ' + (mode === k ? 'btn-primary' : 'btn-ghost')} onClick={() => { setMode(k); stab.current.release(); }}>
+          <button key={k} role="tab" aria-selected={mode === k} className={'btn btn-sm ' + (mode === k ? 'btn-primary' : 'btn-ghost')} onClick={() => { if (k === 'sentence') stop(); setMode(k); stab.current.release(); }}>
             {label}
           </button>
         ))}
       </div>
 
-      {mode === 'alphabet' ? (
+      {mode === 'sentence' ? (
+        <>
+          <SignCoach />
+          <div className="mt-6"><ApiActivity /></div>
+        </>
+      ) : mode === 'alphabet' ? (
         <div className="mt-6 lab-grid">
           <div className="stage pad-lg flex flex-col items-center">
             <span className="eyebrow" style={{ color: '#7cf2e8' }}>Letter {picked}</span>

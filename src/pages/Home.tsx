@@ -60,11 +60,11 @@ export default function Home() {
               Grow <span className="t">Without Limits</span>.
             </h1>
             <p className="lede">
-              Over 1,000 free courses in plain English with key signs, a camera lab that reads your fingerspelling, translation from any language into sign, and a community that answers back.
+              Sign to your phone and it speaks. Speak to it and it signs back. Plus over 1,000 free courses you can watch in ASL.
             </p>
             <div className="flex flex-wrap gap-3 mt-7">
-              <Link to="/courses" className="btn btn-primary btn-lg">Browse courses <ArrowRight size={18} aria-hidden="true" /></Link>
-              <Link to="/lab" className="btn btn-ghost btn-lg"><Camera size={18} aria-hidden="true" /> Try the Sign Lab</Link>
+              <Link to="/bridge" className="btn btn-primary btn-lg"><Camera size={18} aria-hidden="true" /> Start a conversation</Link>
+              <Link to="/courses" className="btn btn-ghost btn-lg">Browse courses <ArrowRight size={18} aria-hidden="true" /></Link>
             </div>
             <dl className="hero-stats">
               <div><dt>Courses</dt><dd>{total ? total.toLocaleString() : '1,000+'}</dd></div>
@@ -89,7 +89,7 @@ export default function Home() {
           <Link to="/lab" className="feature">
             <Hand aria-hidden="true" />
             <span className="feature-title">Sign Lab</span>
-            <span className="muted">Your camera tracks 21 points on your hand and tells you which letter you signed.</span>
+            <span className="muted">Spell letters or sign whole sentences to your camera, and see what was understood.</span>
           </Link>
           <Link to="/talk" className="feature">
             <MessagesSquare aria-hidden="true" />

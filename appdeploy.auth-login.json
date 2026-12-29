@@ -1,0 +1,14 @@
+{
+  "methods": ["google", "apple", "x", "email"],
+  "headline": "Sign in to EdeafyX",
+  "subtitle": "Learn in Sign. Grow Without Limits.",
+  "style": {
+    "mode": "light",
+    "accentColor": "#4415c8",
+    "backgroundColor": "#f4f3fa",
+    "panelColor": "#ffffff",
+    "textColor": "#0a0f33",
+    "fontFamily": "Atkinson Hyperlegible, system-ui, sans-serif",
+    "borderRadius": 14
+  }
+}

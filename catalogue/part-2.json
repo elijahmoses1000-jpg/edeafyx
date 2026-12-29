@@ -1,0 +1,6402 @@
+[
+ {
+  "t": "Spreadsheet Basics for Everyday Data",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Learn to open a spreadsheet, type data into rows and columns, and save your work. You will build a simple list you can use every day.",
+  "m": [
+   [
+    "Find your way around a spreadsheet",
+    [
+     "Rows, columns and cells",
+     "Type and edit data in cells",
+     "Save and name your file"
+    ]
+   ],
+   [
+    "Set up a simple data table",
+    [
+     "Choose clear column headings",
+     "Keep one fact per cell",
+     "Format dates and numbers"
+    ]
+   ],
+   [
+    "Use your table each day",
+    [
+     "Add new rows safely",
+     "Freeze the header row",
+     "Print or share your table"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Sorting and Filtering Data in Spreadsheets",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Sort a list from smallest to largest and filter rows to find what you need. You will answer simple questions from your own data.",
+  "m": [
+   [
+    "Sort your data",
+    [
+     "Sort text from A to Z",
+     "Sort numbers from high to low",
+     "Sort by more than one column"
+    ]
+   ],
+   [
+    "Filter your data",
+    [
+     "Turn on the filter buttons",
+     "Show only rows that match",
+     "Clear filters without losing data"
+    ]
+   ],
+   [
+    "Answer questions with filters",
+    [
+     "Find all sales from one month",
+     "Count rows that match a rule",
+     "Copy filtered results to a new sheet"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Simple Formulas for Totals and Averages",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Use SUM, AVERAGE, MIN, MAX and COUNT to get quick answers. You will learn how to fix the most common formula errors.",
+  "m": [
+   [
+    "Write your first formula",
+    [
+     "Start every formula with equals",
+     "Add numbers with SUM",
+     "Copy a formula down a column"
+    ]
+   ],
+   [
+    "Find typical values",
+    [
+     "Use AVERAGE for the middle value",
+     "Find the lowest and highest numbers",
+     "Count items with COUNT and COUNTA"
+    ]
+   ],
+   [
+    "Fix formula problems",
+    [
+     "Read common error messages",
+     "Check cell references are correct",
+     "Lock a cell with dollar signs"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making Clear Bar and Line Charts",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Turn a small table into a bar or line chart that others can read. You will add titles, labels and colours that are easy to see.",
+  "m": [
+   [
+    "Pick the right chart",
+    [
+     "Bar charts for comparing groups",
+     "Line charts for change over time",
+     "When to avoid pie charts"
+    ]
+   ],
+   [
+    "Build a chart from a table",
+    [
+     "Select the right data range",
+     "Insert and resize the chart",
+     "Change the chart type"
+    ]
+   ],
+   [
+    "Make your chart easy to read",
+    [
+     "Write a clear chart title",
+     "Label the axes and units",
+     "Use high contrast colours"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Reading Charts and Graphs Correctly",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Read bar, line and pie charts and explain what they show in plain words. You will spot charts that give a false picture.",
+  "m": [
+   [
+    "Read the parts of a chart",
+    [
+     "Find the title and source",
+     "Read the axis numbers",
+     "Match colours to the legend"
+    ]
+   ],
+   [
+    "Explain what a chart shows",
+    [
+     "Describe the biggest and smallest",
+     "Describe a rise or fall",
+     "Write one clear sentence summary"
+    ]
+   ],
+   [
+    "Spot misleading charts",
+    [
+     "Axes that do not start at zero",
+     "Missing data and hidden dates",
+     "Charts with no source"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Collecting Data With Online Forms",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Build a short online form with Google Forms or Microsoft Forms. You will collect answers and see them in a spreadsheet.",
+  "m": [
+   [
+    "Plan your questions",
+    [
+     "Decide what you need to know",
+     "Choose multiple choice or short answer",
+     "Keep questions short and clear"
+    ]
+   ],
+   [
+    "Build and share the form",
+    [
+     "Create a new form",
+     "Add required questions",
+     "Share the link by WhatsApp or email"
+    ]
+   ],
+   [
+    "Use the answers",
+    [
+     "Link answers to a spreadsheet",
+     "Read the summary charts",
+     "Close the form when finished"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using AI Chat Assistants Safely",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Use tools like ChatGPT, Gemini or Claude for everyday tasks. You will learn what to share, what to keep private and how to check answers.",
+  "m": [
+   [
+    "Start a chat with AI",
+    [
+     "Create an account safely",
+     "Type your first question",
+     "Ask a follow up question"
+    ]
+   ],
+   [
+    "Keep your information safe",
+    [
+     "Never share passwords or BVN",
+     "Remove names from private documents",
+     "Check the app privacy settings"
+    ]
+   ],
+   [
+    "Check what AI tells you",
+    [
+     "AI can be wrong with confidence",
+     "Compare answers with trusted sources",
+     "Ask the AI for its sources"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing Clear Prompts for AI Tools",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Write short, clear instructions that get better answers from AI tools. You will use a simple prompt pattern for work and study.",
+  "m": [
+   [
+    "Understand what a prompt is",
+    [
+     "What the AI sees in your prompt",
+     "Why vague prompts give vague answers",
+     "Say who the answer is for"
+    ]
+   ],
+   [
+    "Build a strong prompt",
+    [
+     "Give the task and the goal",
+     "Add examples and limits",
+     "Ask for a format like a table"
+    ]
+   ],
+   [
+    "Improve the answer",
+    [
+     "Ask the AI to make it shorter",
+     "Correct mistakes in the next message",
+     "Save prompts that work well"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Spotting AI Fake Images and Videos",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Check photos and videos for signs they were made or changed by AI. You will use simple tools to check before you believe or share.",
+  "m": [
+   [
+    "Know how fakes are made",
+    [
+     "What AI image tools can do",
+     "What voice and face swaps are",
+     "Why fakes spread fast"
+    ]
+   ],
+   [
+    "Look for warning signs",
+    [
+     "Strange hands, text and shadows",
+     "Lips that do not match captions",
+     "Pictures with no clear source"
+    ]
+   ],
+   [
+    "Check before you share",
+    [
+     "Use reverse image search",
+     "Look for the original post",
+     "Report fake content on the app"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Protecting Your Personal Data Online",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Keep your NIN, BVN, phone number and photos safe online. You will set strong passwords and change privacy settings on your phone.",
+  "m": [
+   [
+    "Know what personal data is",
+    [
+     "Names, numbers and addresses",
+     "Photos and location data",
+     "Why criminals want your data"
+    ]
+   ],
+   [
+    "Lock your accounts",
+    [
+     "Create strong passwords and passphrases",
+     "Turn on two step verification",
+     "Use a password manager"
+    ]
+   ],
+   [
+    "Share less online",
+    [
+     "Change app permissions on your phone",
+     "Set social media profiles to private",
+     "Think before filling online forms"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Percentages and Averages in Data",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Work out percentages, averages and simple changes by hand and in a spreadsheet. You will explain numbers in news and reports.",
+  "m": [
+   [
+    "Work with percentages",
+    [
+     "What per cent means",
+     "Find a percentage of a number",
+     "Work out percentage increase"
+    ]
+   ],
+   [
+    "Work with averages",
+    [
+     "Mean, median and mode",
+     "When the median is fairer",
+     "Averages in a spreadsheet"
+    ]
+   ],
+   [
+    "Use numbers in real life",
+    [
+     "Read price increase news",
+     "Compare two offers fairly",
+     "Explain a number in one sentence"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Keeping a Tidy Data Table",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Set up tables that are easy to sort, count and share. You will avoid merged cells, mixed formats and other common problems.",
+  "m": [
+   [
+    "Plan your table",
+    [
+     "One row for each record",
+     "One column for each fact",
+     "Give each record an ID number"
+    ]
+   ],
+   [
+    "Keep data consistent",
+    [
+     "Use drop down lists",
+     "Write dates the same way",
+     "Avoid extra spaces and blank rows"
+    ]
+   ],
+   [
+    "Protect your table",
+    [
+     "Lock heading rows and formulas",
+     "Keep a backup copy",
+     "Write a short notes tab"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using AI to Write and Check Text",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Use AI tools to draft messages, fix spelling and make writing clearer. You will keep your own voice and check facts before sending.",
+  "m": [
+   [
+    "Draft with AI help",
+    [
+     "Ask for a first draft",
+     "Give your key points first",
+     "Choose the right tone"
+    ]
+   ],
+   [
+    "Edit your writing with AI",
+    [
+     "Fix spelling and grammar",
+     "Make long sentences shorter",
+     "Turn notes into a clear email"
+    ]
+   ],
+   [
+    "Keep the writing yours",
+    [
+     "Check names, dates and numbers",
+     "Add your own details",
+     "Know when not to use AI"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Checking Facts Before You Share",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Check news, WhatsApp forwards and social posts before you believe or share them. You will use simple steps and trusted fact check sites.",
+  "m": [
+   [
+    "Pause before you share",
+    [
+     "Notice strong feelings in posts",
+     "Look for the date and source",
+     "Ask who gains if you share"
+    ]
+   ],
+   [
+    "Check the claim",
+    [
+     "Search for the same story elsewhere",
+     "Use fact check sites like Dubawa",
+     "Check photos with image search"
+    ]
+   ],
+   [
+    "Correct false information kindly",
+    [
+     "Reply with a trusted link",
+     "Talk to family about fake news",
+     "Report false posts on the app"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Google Sheets for Group Work",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Share one spreadsheet with a team, edit together and see who changed what. You will set access rights and use comments well.",
+  "m": [
+   [
+    "Share a sheet safely",
+    [
+     "Choose viewer, commenter or editor",
+     "Share with a link or email",
+     "Stop sharing when work ends"
+    ]
+   ],
+   [
+    "Work together in real time",
+    [
+     "See who is editing now",
+     "Leave comments and tag people",
+     "Assign tasks with comments"
+    ]
+   ],
+   [
+    "Track changes",
+    [
+     "Open version history",
+     "Restore an older version",
+     "Protect important ranges"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding How AI Tools Work",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Learn in plain words how AI chat, image and caption tools are trained and why they make mistakes. You will choose tools with care.",
+  "m": [
+   [
+    "Learn what AI is",
+    [
+     "Patterns learned from data",
+     "Chat tools and image tools",
+     "What AI cannot do"
+    ]
+   ],
+   [
+    "Know why AI makes mistakes",
+    [
+     "Made up answers and facts",
+     "Old or missing information",
+     "Bias from training data"
+    ]
+   ],
+   [
+    "Choose AI tools wisely",
+    [
+     "Free and paid tools",
+     "Read the terms of use",
+     "Match the tool to the task"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using AI Captions and Transcripts Well",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Turn on automatic captions and transcripts in meetings and videos. You will check them for errors and fix the words that matter.",
+  "m": [
+   [
+    "Turn on captions",
+    [
+     "Live captions on your phone",
+     "Captions in Zoom, Meet and Teams",
+     "Captions on YouTube videos"
+    ]
+   ],
+   [
+    "Get better transcripts",
+    [
+     "Save meeting transcripts",
+     "Search a transcript for key words",
+     "Share notes from a transcript"
+    ]
+   ],
+   [
+    "Handle caption errors",
+    [
+     "Common errors with names and accents",
+     "Ask for a correction after meetings",
+     "When to ask for a human captioner"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Saving and Organising Files and Folders",
+  "c": "Data and AI literacy",
+  "l": "Beginner",
+  "d": "Name, save and organise your files on a phone, computer and cloud drive. You will find any document quickly and keep backups.",
+  "m": [
+   [
+    "Name files clearly",
+    [
+     "Use dates in file names",
+     "Avoid names like final final",
+     "Keep names short and clear"
+    ]
+   ],
+   [
+    "Build a folder system",
+    [
+     "Create folders by topic",
+     "Move and copy files",
+     "Use Google Drive or OneDrive"
+    ]
+   ],
+   [
+    "Keep files safe",
+    [
+     "Back up to the cloud",
+     "Clear old and duplicate files",
+     "Share a folder link safely"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Cleaning Messy Data in Spreadsheets",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Find and fix duplicates, extra spaces, wrong formats and missing values. You will turn a messy export into a clean table ready to use.",
+  "m": [
+   [
+    "Find the problems",
+    [
+     "Scan data with filters",
+     "Spot duplicates and blanks",
+     "Find numbers stored as text"
+    ]
+   ],
+   [
+    "Fix common problems",
+    [
+     "Use TRIM and CLEAN",
+     "Split text into columns",
+     "Remove duplicate rows"
+    ]
+   ],
+   [
+    "Keep a clean process",
+    [
+     "Keep the raw data untouched",
+     "Write down each cleaning step",
+     "Check totals before and after"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Lookup Formulas With XLOOKUP and VLOOKUP",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Use lookup formulas to pull matching data from one table into another. You will fix errors when a match is not found.",
+  "m": [
+   [
+    "Understand lookups",
+    [
+     "Why we match two tables",
+     "Lookup value and return column",
+     "Exact match versus close match"
+    ]
+   ],
+   [
+    "Write lookup formulas",
+    [
+     "Write a VLOOKUP formula",
+     "Write an XLOOKUP formula",
+     "Look up data from another sheet"
+    ]
+   ],
+   [
+    "Handle lookup errors",
+    [
+     "Fix the N/A error",
+     "Use IFERROR for clean results",
+     "Check keys match exactly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Pivot Tables for Quick Summaries",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Build pivot tables that sum, count and group large lists in seconds. You will answer business questions and make pivot charts.",
+  "m": [
+   [
+    "Build a pivot table",
+    [
+     "Prepare your source data",
+     "Insert a pivot table",
+     "Drag fields into rows and values"
+    ]
+   ],
+   [
+    "Summarise in different ways",
+    [
+     "Sum, count and average",
+     "Group dates by month",
+     "Show values as percentages"
+    ]
+   ],
+   [
+    "Use pivot results",
+    [
+     "Filter with slicers",
+     "Refresh after new data",
+     "Create a pivot chart"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "SQL Basics for Asking Data Questions",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Write simple SQL queries to select, filter and sort data in a database. You will practise with free online tools and sample tables.",
+  "m": [
+   [
+    "Learn what a database is",
+    [
+     "Tables, rows and columns",
+     "What SQL is used for",
+     "Open a free SQL practice tool"
+    ]
+   ],
+   [
+    "Select and filter data",
+    [
+     "Use SELECT and FROM",
+     "Filter rows with WHERE",
+     "Use AND, OR and NOT"
+    ]
+   ],
+   [
+    "Sort and limit results",
+    [
+     "Sort with ORDER BY",
+     "Show top rows with LIMIT",
+     "Find unique values with DISTINCT"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Joining Tables With SQL",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Combine data from two or more tables using SQL joins. You will know when to use inner joins and left joins and check the results.",
+  "m": [
+   [
+    "Understand keys",
+    [
+     "Primary keys in a table",
+     "Foreign keys that link tables",
+     "Draw a simple table diagram"
+    ]
+   ],
+   [
+    "Write join queries",
+    [
+     "Write an INNER JOIN",
+     "Write a LEFT JOIN",
+     "Use table aliases"
+    ]
+   ],
+   [
+    "Check your joins",
+    [
+     "Find missing matches",
+     "Avoid duplicate rows",
+     "Count rows before and after joins"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building Dashboards in Looker Studio",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Connect a Google Sheet to Looker Studio and build a simple dashboard. You will add charts, filters and share it with your team.",
+  "m": [
+   [
+    "Connect your data",
+    [
+     "Open Looker Studio for free",
+     "Connect a Google Sheet",
+     "Check field types"
+    ]
+   ],
+   [
+    "Add charts and scorecards",
+    [
+     "Add a scorecard for totals",
+     "Add bar and time series charts",
+     "Add a date range control"
+    ]
+   ],
+   [
+    "Share your dashboard",
+    [
+     "Set a clear page layout",
+     "Share view only access",
+     "Schedule an email report"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Power BI Basics for Reports",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Load data into Power BI Desktop, build visuals and publish a simple report. You will use filters and slicers to explore your data.",
+  "m": [
+   [
+    "Get started with Power BI",
+    [
+     "Install Power BI Desktop",
+     "Load an Excel file",
+     "Clean data in Power Query"
+    ]
+   ],
+   [
+    "Build report visuals",
+    [
+     "Add a column chart",
+     "Add cards and tables",
+     "Use slicers to filter"
+    ]
+   ],
+   [
+    "Share your report",
+    [
+     "Format the report page",
+     "Publish to the Power BI service",
+     "Export a report to PDF"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Prompt Patterns for Better AI Answers",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Use tested prompt patterns such as roles, examples and step by step checks. You will get more useful and reliable answers from AI.",
+  "m": [
+   [
+    "Give the AI context",
+    [
+     "Set a role for the AI",
+     "Share background information",
+     "State the audience and length"
+    ]
+   ],
+   [
+    "Use proven patterns",
+    [
+     "Give examples of good output",
+     "Ask for step by step reasoning",
+     "Ask the AI to ask you questions"
+    ]
+   ],
+   [
+    "Test and reuse prompts",
+    [
+     "Compare two prompt versions",
+     "Build a personal prompt library",
+     "Adapt prompts for new tasks"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using AI to Analyse Spreadsheet Data",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Ask AI tools to explain, summarise and chart spreadsheet data. You will check the AI results against your own formulas.",
+  "m": [
+   [
+    "Prepare data for AI",
+    [
+     "Remove private information first",
+     "Upload a clean CSV file",
+     "Describe what each column means"
+    ]
+   ],
+   [
+    "Ask good data questions",
+    [
+     "Ask for summaries and trends",
+     "Ask the AI to write formulas",
+     "Ask for a chart suggestion"
+    ]
+   ],
+   [
+    "Check the AI results",
+    [
+     "Recheck totals with formulas",
+     "Watch for invented numbers",
+     "Write your own final summary"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Data Privacy Rules and the NDPA",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Understand the main ideas of the Nigeria Data Protection Act and similar laws. You will handle customer and staff data in a lawful way.",
+  "m": [
+   [
+    "Learn the key privacy ideas",
+    [
+     "What personal data means in law",
+     "Consent and lawful reasons",
+     "Sensitive data needs extra care"
+    ]
+   ],
+   [
+    "Know the rights of people",
+    [
+     "Right to see their data",
+     "Right to correct or delete data",
+     "How to answer a data request"
+    ]
+   ],
+   [
+    "Handle data safely at work",
+    [
+     "Collect only what you need",
+     "Store and share data securely",
+     "What to do after a data breach"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Designing Surveys That Give Good Data",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Plan fair surveys with clear questions and useful answer options. You will avoid leading questions and make surveys accessible to Deaf people.",
+  "m": [
+   [
+    "Plan your survey",
+    [
+     "Set one clear goal",
+     "Choose who to ask",
+     "Decide how many answers you need"
+    ]
+   ],
+   [
+    "Write good questions",
+    [
+     "Avoid leading questions",
+     "Use balanced answer scales",
+     "Add sign language video questions"
+    ]
+   ],
+   [
+    "Analyse survey results",
+    [
+     "Clean and code answers",
+     "Count and chart responses",
+     "Report results honestly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Telling Stories With Data Charts",
+  "c": "Data and AI literacy",
+  "l": "Intermediate",
+  "d": "Choose the right chart and write a clear message so people act on your data. You will present findings to a manager or group.",
+  "m": [
+   [
+    "Find the main message",
+    [
+     "Ask what the reader needs",
+     "Pick one key finding",
+     "Write the headline first"
+    ]
+   ],
+   [
+    "Design charts that explain",
+    [
+     "Remove extra lines and colours",
+     "Highlight the important bar",
+     "Add notes on the chart"
+    ]
+   ],
+   [
+    "Present your data story",
+    [
+     "Order charts in a clear flow",
+     "Write a short summary slide",
+     "Take questions with an interpreter"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "SQL Grouping and Summary Queries",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Use GROUP BY, HAVING and summary functions to answer bigger questions. You will write subqueries and check results with care.",
+  "m": [
+   [
+    "Summarise with SQL",
+    [
+     "Use COUNT, SUM and AVG",
+     "Group rows with GROUP BY",
+     "Filter groups with HAVING"
+    ]
+   ],
+   [
+    "Write more complex queries",
+    [
+     "Use subqueries",
+     "Use CASE for categories",
+     "Work with dates in SQL"
+    ]
+   ],
+   [
+    "Make queries clear and correct",
+    [
+     "Format queries for reading",
+     "Add comments to queries",
+     "Test results against a spreadsheet"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Data Modelling for Power BI Reports",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Build a star schema, create relationships and write simple DAX measures. You will make reports that are fast and correct.",
+  "m": [
+   [
+    "Plan a data model",
+    [
+     "Fact tables and dimension tables",
+     "Build a star schema",
+     "Create a date table"
+    ]
+   ],
+   [
+    "Build relationships",
+    [
+     "Set one to many relationships",
+     "Fix filter direction problems",
+     "Hide fields users do not need"
+    ]
+   ],
+   [
+    "Write DAX measures",
+    [
+     "Measures versus calculated columns",
+     "Write SUM and CALCULATE measures",
+     "Compare this year and last year"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building Simple AI Workflows With No Code",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Connect AI tools to forms, sheets and email using no code tools like Zapier or Make. You will build a small workflow and test it safely.",
+  "m": [
+   [
+    "Plan an AI workflow",
+    [
+     "Pick a repeated task",
+     "Map each step on paper",
+     "Decide where a human checks"
+    ]
+   ],
+   [
+    "Build the workflow",
+    [
+     "Connect a form to a sheet",
+     "Add an AI step to summarise",
+     "Send a result by email"
+    ]
+   ],
+   [
+    "Run the workflow safely",
+    [
+     "Test with fake data first",
+     "Watch costs and limits",
+     "Log errors and fix them"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Checking AI Output for Bias and Errors",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Test AI answers for bias, missing groups and false facts. You will build a simple checklist your team can use before publishing AI work.",
+  "m": [
+   [
+    "Understand AI bias",
+    [
+     "Where bias comes from",
+     "How Deaf people can be left out",
+     "Examples of harmful outputs"
+    ]
+   ],
+   [
+    "Test AI answers",
+    [
+     "Ask the same question in new ways",
+     "Test with different names and groups",
+     "Check facts against sources"
+    ]
+   ],
+   [
+    "Build a review process",
+    [
+     "Write an AI review checklist",
+     "Record problems you find",
+     "Decide when to stop using a tool"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Python Basics for Data Analysis",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Use Python and pandas in a free notebook to load, clean and summarise data. You will make a chart from a CSV file.",
+  "m": [
+   [
+    "Start with Python",
+    [
+     "Open Google Colab",
+     "Variables and data types",
+     "Lists and simple loops"
+    ]
+   ],
+   [
+    "Work with pandas",
+    [
+     "Load a CSV file",
+     "Select and filter columns",
+     "Handle missing values"
+    ]
+   ],
+   [
+    "Summarise and chart data",
+    [
+     "Group and count data",
+     "Make a bar chart",
+     "Save your results"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Planning a Data Project From Start to Finish",
+  "c": "Data and AI literacy",
+  "l": "Advanced",
+  "d": "Plan a real data project from question to final report. You will define goals, collect data, analyse it and share clear results.",
+  "m": [
+   [
+    "Define the project",
+    [
+     "Write the main question",
+     "Identify data sources",
+     "Set a timeline and roles"
+    ]
+   ],
+   [
+    "Collect and analyse data",
+    [
+     "Get permission to use data",
+     "Clean and check the data",
+     "Choose the right analysis"
+    ]
+   ],
+   [
+    "Share and act on results",
+    [
+     "Build a short report",
+     "Present to decision makers",
+     "Plan the next steps"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "AI Tools That Support Deaf Learners",
+  "c": "Data and AI literacy",
+  "l": "All levels",
+  "d": "Explore AI tools for captions, transcripts, text summaries and study support. You will choose tools that fit your needs and budget.",
+  "m": [
+   [
+    "Find useful AI tools",
+    [
+     "Live caption and transcript apps",
+     "Text summary tools",
+     "Sign language research tools"
+    ]
+   ],
+   [
+    "Use AI for study",
+    [
+     "Summarise long readings",
+     "Make flashcards from notes",
+     "Ask AI to explain hard words"
+    ]
+   ],
+   [
+    "Know the limits",
+    [
+     "Sign language AI is still limited",
+     "Check captions for key facts",
+     "Keep a human interpreter when needed"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Data Words Explained With Sign Vocabulary",
+  "c": "Data and AI literacy",
+  "l": "All levels",
+  "d": "Learn the meaning of common data and AI words with clear examples. You will understand words like dataset, average, algorithm and model.",
+  "m": [
+   [
+    "Words about data",
+    [
+     "Dataset, record and field",
+     "Average, median and range",
+     "Trend, pattern and outlier"
+    ]
+   ],
+   [
+    "Words about AI",
+    [
+     "Algorithm and model",
+     "Training data and prompt",
+     "Chatbot and generative AI"
+    ]
+   ],
+   [
+    "Words about safety",
+    [
+     "Privacy and consent",
+     "Deepfake and scam",
+     "Bias and fairness"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Staying Safe From Deepfake Scams",
+  "c": "Data and AI literacy",
+  "l": "All levels",
+  "d": "Recognise scams that use fake voices, videos and messages from people you trust. You will set up family checks to stop fraud.",
+  "m": [
+   [
+    "Know the scam types",
+    [
+     "Fake video calls from family",
+     "Fake messages from bosses",
+     "Fake celebrity investment ads"
+    ]
+   ],
+   [
+    "Check before you act",
+    [
+     "Call back on a known number",
+     "Ask a secret family question",
+     "Never rush a money transfer"
+    ]
+   ],
+   [
+    "Report and recover",
+    [
+     "Report to your bank quickly",
+     "Report to the police cybercrime unit",
+     "Warn friends and family"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Your Rights When Apps Collect Data",
+  "c": "Data and AI literacy",
+  "l": "All levels",
+  "d": "Understand what apps collect about you and what you can do about it. You will read privacy notices and ask companies to delete your data.",
+  "m": [
+   [
+    "See what apps collect",
+    [
+     "Location, contacts and photos",
+     "Loan apps and your contacts",
+     "Cookies on websites"
+    ]
+   ],
+   [
+    "Read privacy notices",
+    [
+     "Find the privacy policy",
+     "Look for who gets your data",
+     "Spot risky permissions"
+    ]
+   ],
+   [
+    "Use your rights",
+    [
+     "Ask to see your data",
+     "Ask to delete your data",
+     "Complain to the NDPC"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Graphic Design Basics With Canva",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Create posters, flyers and social posts in Canva using templates. You will change text, colours and images and download your design.",
+  "m": [
+   [
+    "Start with Canva",
+    [
+     "Create a free Canva account",
+     "Choose a template size",
+     "Find your way around the editor"
+    ]
+   ],
+   [
+    "Edit a template",
+    [
+     "Change text and fonts",
+     "Replace photos and icons",
+     "Change colours to match your style"
+    ]
+   ],
+   [
+    "Save and share designs",
+    [
+     "Download as PNG or PDF",
+     "Share an edit link",
+     "Organise designs in folders"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Design Principles Anyone Can Use",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Use contrast, alignment, spacing and hierarchy to make clean designs. You will fix a busy flyer so the main message stands out.",
+  "m": [
+   [
+    "See what makes good design",
+    [
+     "Contrast that grabs attention",
+     "Alignment that looks tidy",
+     "White space that lets designs breathe"
+    ]
+   ],
+   [
+    "Guide the reader's eye",
+    [
+     "Make the main message biggest",
+     "Group related items together",
+     "Limit each design to one focus"
+    ]
+   ],
+   [
+    "Fix a weak design",
+    [
+     "Find problems in a busy flyer",
+     "Remove extra elements",
+     "Compare before and after"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Choosing Colours and Fonts With Confidence",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Pick colour palettes and font pairs that look good and are easy to read. You will check colour contrast for people with low vision.",
+  "m": [
+   [
+    "Work with colour",
+    [
+     "The colour wheel in plain words",
+     "Build a three colour palette",
+     "What colours mean in different cultures"
+    ]
+   ],
+   [
+    "Work with fonts",
+    [
+     "Serif and sans serif fonts",
+     "Pair a heading font and body font",
+     "Choose readable font sizes"
+    ]
+   ],
+   [
+    "Check readability",
+    [
+     "Test colour contrast online",
+     "Avoid text over busy photos",
+     "Test designs on a phone screen"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Phone Photography for Beginners",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Take sharp, well lit photos with your phone. You will use light, framing and focus to take better pictures of people and products.",
+  "m": [
+   [
+    "Know your phone camera",
+    [
+     "Clean the lens first",
+     "Tap to focus and set exposure",
+     "Use the grid lines"
+    ]
+   ],
+   [
+    "Use light well",
+    [
+     "Shoot near a window",
+     "Avoid harsh midday sun",
+     "Use a white sheet to bounce light"
+    ]
+   ],
+   [
+    "Frame better photos",
+    [
+     "Follow the rule of thirds",
+     "Change your angle and height",
+     "Keep backgrounds simple"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Product Photos That Help You Sell",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Take clean product photos at home for Instagram, WhatsApp and online stores. You will set up a simple backdrop and edit photos quickly.",
+  "m": [
+   [
+    "Set up a home studio",
+    [
+     "Build a backdrop with card",
+     "Use daylight from a window",
+     "Keep your phone steady"
+    ]
+   ],
+   [
+    "Shoot your products",
+    [
+     "Take front, side and detail shots",
+     "Show products in use",
+     "Show size with everyday objects"
+    ]
+   ],
+   [
+    "Edit and prepare photos",
+    [
+     "Crop and straighten images",
+     "Adjust brightness and colour",
+     "Resize photos for online stores"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Editing Photos on Your Phone",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Edit photos with free apps like Snapseed and Lightroom Mobile. You will fix light, colour and crop and keep edits looking natural.",
+  "m": [
+   [
+    "Make basic edits",
+    [
+     "Crop and rotate photos",
+     "Adjust brightness and contrast",
+     "Fix white balance"
+    ]
+   ],
+   [
+    "Use editing tools",
+    [
+     "Remove small spots and marks",
+     "Sharpen details carefully",
+     "Use presets and filters wisely"
+    ]
+   ],
+   [
+    "Keep photos natural",
+    [
+     "Avoid heavy skin smoothing",
+     "Check edits on another screen",
+     "Save a copy of the original"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Video Editing With CapCut for Beginners",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Cut clips, add music, text and transitions in CapCut on your phone. You will make a short video ready for social media.",
+  "m": [
+   [
+    "Start a CapCut project",
+    [
+     "Import clips and photos",
+     "Trim and split clips",
+     "Change the order of clips"
+    ]
+   ],
+   [
+    "Add text and effects",
+    [
+     "Add titles and text boxes",
+     "Add simple transitions",
+     "Adjust speed of clips"
+    ]
+   ],
+   [
+    "Finish and export",
+    [
+     "Choose the right aspect ratio",
+     "Export in high quality",
+     "Save your project for later"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Adding Captions to Your Videos",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Add accurate captions to your videos with auto caption tools and manual edits. You will make videos everyone can follow.",
+  "m": [
+   [
+    "Know why captions matter",
+    [
+     "Captions for Deaf viewers",
+     "Captions for silent scrolling",
+     "Captions and search results"
+    ]
+   ],
+   [
+    "Create captions",
+    [
+     "Use auto captions in CapCut",
+     "Correct every caption line",
+     "Time captions to the speech"
+    ]
+   ],
+   [
+    "Style captions well",
+    [
+     "Pick a clear font and size",
+     "Use a background box for contrast",
+     "Keep captions away from faces"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Filming Clear Sign Language Videos",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Film sign language videos where hands, face and body are easy to see. You will set up light, framing and background for clear signing.",
+  "m": [
+   [
+    "Set up your space",
+    [
+     "Choose a plain background",
+     "Wear clothes that contrast with skin",
+     "Light your face and hands evenly"
+    ]
+   ],
+   [
+    "Frame the signer",
+    [
+     "Show the head to the waist",
+     "Leave room for signing space",
+     "Keep the camera at eye level"
+    ]
+   ],
+   [
+    "Record and check",
+    [
+     "Record a short test clip",
+     "Check hands are not blurred",
+     "Record in short sections"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making Social Media Posts That Get Noticed",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Design eye catching posts for Instagram, Facebook, TikTok and WhatsApp Status. You will plan a simple look and write short captions.",
+  "m": [
+   [
+    "Know each platform",
+    [
+     "Post sizes for each app",
+     "What works on Instagram and TikTok",
+     "Using WhatsApp Status for business"
+    ]
+   ],
+   [
+    "Design strong posts",
+    [
+     "Use one clear message",
+     "Use your brand colours",
+     "Add alt text to images"
+    ]
+   ],
+   [
+    "Write post captions",
+    [
+     "Write a short hook line",
+     "Add a call to action",
+     "Use hashtags with care"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Visual Storytelling for Beginners",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Tell a clear story with pictures, video and text. You will plan a beginning, middle and end and use images that show feelings.",
+  "m": [
+   [
+    "Find your story",
+    [
+     "Choose one main message",
+     "Know who your audience is",
+     "Pick a main character"
+    ]
+   ],
+   [
+    "Plan the story in pictures",
+    [
+     "Draw a simple storyboard",
+     "Beginning, middle and end",
+     "Show feelings with faces and body"
+    ]
+   ],
+   [
+    "Share your story",
+    [
+     "Choose photos or video",
+     "Add short captions",
+     "Get feedback from friends"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Designing a Simple Logo in Canva",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Design a simple logo for a small business or group using Canva. You will choose shapes, fonts and colours that are easy to recognise.",
+  "m": [
+   [
+    "Plan your logo",
+    [
+     "Know what your business stands for",
+     "Look at logos you like",
+     "Sketch three ideas on paper"
+    ]
+   ],
+   [
+    "Build the logo in Canva",
+    [
+     "Use simple shapes and icons",
+     "Pick one or two fonts",
+     "Choose brand colours"
+    ]
+   ],
+   [
+    "Test and save your logo",
+    [
+     "Check the logo at small sizes",
+     "Make a black and white version",
+     "Download with a clear background"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Designing Flyers and Posters for Events",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Design flyers and posters that give event details clearly. You will add date, time, place and access information such as interpreters.",
+  "m": [
+   [
+    "Plan the content",
+    [
+     "List the key event facts",
+     "Add access information",
+     "Choose the most important line"
+    ]
+   ],
+   [
+    "Lay out the flyer",
+    [
+     "Use a strong headline",
+     "Place details in clear blocks",
+     "Add a QR code for more details"
+    ]
+   ],
+   [
+    "Print and share",
+    [
+     "Set size for print",
+     "Save for WhatsApp and Instagram",
+     "Check spelling before printing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Taking Good Portrait Photos",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Take flattering portrait photos of friends, family and clients with a phone. You will use light, poses and backgrounds that look natural.",
+  "m": [
+   [
+    "Light your subject",
+    [
+     "Soft light from a window",
+     "Use open shade outdoors",
+     "Avoid shadows under eyes"
+    ]
+   ],
+   [
+    "Pose people naturally",
+    [
+     "Help people relax",
+     "Simple poses for standing and sitting",
+     "Show hands and signing naturally"
+    ]
+   ],
+   [
+    "Frame and edit portraits",
+    [
+     "Use portrait mode",
+     "Keep eyes sharp",
+     "Make light edits only"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making Short Videos for TikTok and Reels",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Plan, film and edit short vertical videos for TikTok and Instagram Reels. You will use hooks, captions and trends in your own way.",
+  "m": [
+   [
+    "Plan a short video",
+    [
+     "Pick one idea per video",
+     "Write a strong first second",
+     "Plan shots on paper"
+    ]
+   ],
+   [
+    "Film vertical video",
+    [
+     "Hold the phone upright",
+     "Use natural light",
+     "Film several short takes"
+    ]
+   ],
+   [
+    "Edit and post",
+    [
+     "Add captions and text",
+     "Use trending sounds with care",
+     "Post at the right time"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Creating Infographics That Explain Clearly",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Turn facts and steps into simple infographics with Canva. You will use icons, numbers and short text to explain ideas.",
+  "m": [
+   [
+    "Plan your infographic",
+    [
+     "Pick one topic",
+     "Choose the key facts",
+     "Decide on a list or timeline"
+    ]
+   ],
+   [
+    "Design the infographic",
+    [
+     "Use icons for each point",
+     "Show numbers large and clear",
+     "Use a simple colour scheme"
+    ]
+   ],
+   [
+    "Check and share",
+    [
+     "Check facts and sources",
+     "Test readability on a phone",
+     "Share as image and PDF"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Drawing and Sketching for Design Ideas",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Sketch ideas quickly with pencil and paper before you design on a screen. You will draw simple shapes, people and layouts.",
+  "m": [
+   [
+    "Start sketching",
+    [
+     "Choose simple materials",
+     "Draw lines, circles and boxes",
+     "Loosen up with quick sketches"
+    ]
+   ],
+   [
+    "Sketch people and objects",
+    [
+     "Draw simple stick figures",
+     "Show hands and signs",
+     "Draw everyday objects"
+    ]
+   ],
+   [
+    "Sketch design layouts",
+    [
+     "Sketch a poster layout",
+     "Sketch app screens",
+     "Turn sketches into digital designs"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Copyright for Creators",
+  "c": "Design and creative media",
+  "l": "Beginner",
+  "d": "Learn what you can and cannot use in your designs and videos. You will find free images, fonts and music and protect your own work.",
+  "m": [
+   [
+    "Know the basics of copyright",
+    [
+     "What copyright protects",
+     "Why you cannot use any image",
+     "Fair use is limited"
+    ]
+   ],
+   [
+    "Find free resources",
+    [
+     "Free photo sites like Unsplash",
+     "Free fonts and icons",
+     "Royalty free music"
+    ]
+   ],
+   [
+    "Protect your own work",
+    [
+     "Add your name to your work",
+     "Keep your original files",
+     "Handle copying of your work"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Figma Basics for Interface Design",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Use Figma to design simple app and web screens. You will work with frames, shapes, text and components and share your file.",
+  "m": [
+   [
+    "Start with Figma",
+    [
+     "Create a Figma account",
+     "Frames and layers",
+     "Use shapes and text"
+    ]
+   ],
+   [
+    "Build a screen",
+    [
+     "Design a login screen",
+     "Use auto layout",
+     "Align and space elements"
+    ]
+   ],
+   [
+    "Reuse and share",
+    [
+     "Create components",
+     "Share a file for comments",
+     "Export images from Figma"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "UI Design for Mobile Apps",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Design mobile app screens that are clear and easy to use. You will plan user flows, use layout grids and follow button and text rules.",
+  "m": [
+   [
+    "Plan the app screens",
+    [
+     "Write the user's main task",
+     "Draw a user flow",
+     "List screens you need"
+    ]
+   ],
+   [
+    "Design mobile screens",
+    [
+     "Use a layout grid",
+     "Design clear buttons",
+     "Make touch areas big enough"
+    ]
+   ],
+   [
+    "Test your design",
+    [
+     "Make a clickable prototype",
+     "Test with real users",
+     "Improve based on feedback"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Designing Accessible Visuals for Deaf Audiences",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Design visuals and videos that Deaf and hard of hearing people can fully use. You will add captions, sign language and visual alerts.",
+  "m": [
+   [
+    "Know Deaf viewer needs",
+    [
+     "Visual first communication",
+     "Captions and sign language together",
+     "Plain language on screen"
+    ]
+   ],
+   [
+    "Design for access",
+    [
+     "Place the interpreter window well",
+     "Show sound cues visually",
+     "Use clear text and contrast"
+    ]
+   ],
+   [
+    "Check accessibility",
+    [
+     "Test with Deaf viewers",
+     "Use an accessibility checklist",
+     "Fix problems before launch"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Editing Videos With Interpreter Windows",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Add a sign language interpreter window to videos in CapCut or Premiere. You will place, size and sync the interpreter correctly.",
+  "m": [
+   [
+    "Plan the interpreter layout",
+    [
+     "Choose picture in picture size",
+     "Pick a corner position",
+     "Plan a plain background"
+    ]
+   ],
+   [
+    "Edit the interpreter clip",
+    [
+     "Remove the background with a green screen",
+     "Sync signing with speech",
+     "Keep the interpreter visible all the time"
+    ]
+   ],
+   [
+    "Check the final video",
+    [
+     "Check signing is clear on phones",
+     "Add captions as well",
+     "Get feedback from Deaf viewers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Brand Identity Design for Small Businesses",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Build a simple brand kit with logo, colours, fonts and style rules. You will apply the brand to posts, cards and packaging.",
+  "m": [
+   [
+    "Define the brand",
+    [
+     "Brand values and personality",
+     "Know the target customer",
+     "Look at competitors"
+    ]
+   ],
+   [
+    "Build a brand kit",
+    [
+     "Create logo versions",
+     "Pick brand colours and fonts",
+     "Choose a photo style"
+    ]
+   ],
+   [
+    "Apply the brand",
+    [
+     "Design business cards",
+     "Design social media templates",
+     "Write a one page style guide"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Planning a Content Calendar for Social Media",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Plan a month of posts with themes, dates and simple goals. You will batch create content and track which posts do well.",
+  "m": [
+   [
+    "Set content goals",
+    [
+     "Pick your main goal",
+     "Know your audience",
+     "Choose content themes"
+    ]
+   ],
+   [
+    "Build the calendar",
+    [
+     "Use a spreadsheet or Trello",
+     "Plan posts by week",
+     "Include holidays and events"
+    ]
+   ],
+   [
+    "Create and review content",
+    [
+     "Batch create posts",
+     "Schedule posts with Meta Business Suite",
+     "Check post results monthly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Animation Basics With Free Tools",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Make simple animations with Canva, CapCut and free motion apps. You will animate text, shapes and characters for short clips.",
+  "m": [
+   [
+    "Learn how animation works",
+    [
+     "Frames and timing",
+     "Keyframes in plain words",
+     "Ease in and ease out"
+    ]
+   ],
+   [
+    "Animate text and shapes",
+    [
+     "Animate titles in Canva",
+     "Move shapes with keyframes",
+     "Make a looping animation"
+    ]
+   ],
+   [
+    "Animate simple characters",
+    [
+     "Draw a simple character",
+     "Animate a wave or nod",
+     "Export as MP4 or GIF"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Colour Correction for Video",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Correct and grade video colour so clips match and skin tones look natural. You will use CapCut and DaVinci Resolve tools.",
+  "m": [
+   [
+    "Correct basic colour",
+    [
+     "Fix exposure and contrast",
+     "Fix white balance",
+     "Match clips from different cameras"
+    ]
+   ],
+   [
+    "Grade for mood",
+    [
+     "Warm and cool looks",
+     "Use LUTs with care",
+     "Keep skin tones natural"
+    ]
+   ],
+   [
+    "Check your colour",
+    [
+     "Use scopes in plain words",
+     "Check on phone and laptop",
+     "Export with correct settings"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Documentary Storytelling With Video",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Plan and film a short documentary about a real person or community. You will interview with an interpreter and edit a clear story.",
+  "m": [
+   [
+    "Plan the documentary",
+    [
+     "Choose a real story",
+     "Get consent from people",
+     "Plan interviews and shots"
+    ]
+   ],
+   [
+    "Film interviews and scenes",
+    [
+     "Film signed interviews clearly",
+     "Capture everyday scenes",
+     "Record extra shots for editing"
+    ]
+   ],
+   [
+    "Edit the documentary",
+    [
+     "Build the story structure",
+     "Add captions and translations",
+     "Share at a screening"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Designing Presentations That People Remember",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Design slides with clear visuals and few words. You will present with confidence using an interpreter or captions.",
+  "m": [
+   [
+    "Plan your presentation",
+    [
+     "Choose one main message",
+     "Build a simple outline",
+     "Write short slide titles"
+    ]
+   ],
+   [
+    "Design strong slides",
+    [
+     "One idea per slide",
+     "Use images and icons",
+     "Use large readable text"
+    ]
+   ],
+   [
+    "Present your slides",
+    [
+     "Share slides with the interpreter first",
+     "Pace slides for signing",
+     "Answer questions clearly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Photography Lighting and Composition",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Use natural and artificial light and strong composition for better photos. You will try leading lines, framing and simple lighting kits.",
+  "m": [
+   [
+    "Work with light",
+    [
+     "Direction of light",
+     "Hard and soft light",
+     "Use one LED light"
+    ]
+   ],
+   [
+    "Compose strong images",
+    [
+     "Leading lines and framing",
+     "Patterns and symmetry",
+     "Foreground and depth"
+    ]
+   ],
+   [
+    "Shoot a photo series",
+    [
+     "Plan a themed series",
+     "Keep a consistent style",
+     "Pick your best photos"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building a Creative Portfolio Online",
+  "c": "Design and creative media",
+  "l": "Intermediate",
+  "d": "Collect your best design, photo or video work into an online portfolio. You will write short project notes and share your link.",
+  "m": [
+   [
+    "Choose your best work",
+    [
+     "Pick six to ten pieces",
+     "Show a range of skills",
+     "Get honest feedback"
+    ]
+   ],
+   [
+    "Build the portfolio",
+    [
+     "Use Behance or a free site",
+     "Write short project stories",
+     "Show your process sketches"
+    ]
+   ],
+   [
+    "Share your portfolio",
+    [
+     "Add the link to your CV",
+     "Share on LinkedIn",
+     "Update it every few months"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Advanced Figma Prototyping and Design Systems",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Build a small design system in Figma and link screens into realistic prototypes. You will use variants, variables and interactive components.",
+  "m": [
+   [
+    "Build a design system",
+    [
+     "Create colour and text styles",
+     "Set up variables",
+     "Build button variants"
+    ]
+   ],
+   [
+    "Make interactive prototypes",
+    [
+     "Link screens with interactions",
+     "Use smart animate",
+     "Build interactive components"
+    ]
+   ],
+   [
+    "Hand off to developers",
+    [
+     "Use Dev Mode",
+     "Write clear design notes",
+     "Keep files organised"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "UX Research With Deaf Users",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Plan and run user research with Deaf and hard of hearing people. You will run interviews and tests in sign language and report findings.",
+  "m": [
+   [
+    "Plan inclusive research",
+    [
+     "Set research questions",
+     "Recruit Deaf participants fairly",
+     "Book interpreters and pay participants"
+    ]
+   ],
+   [
+    "Run research sessions",
+    [
+     "Run signed interviews",
+     "Run usability tests",
+     "Record sessions with consent"
+    ]
+   ],
+   [
+    "Share findings",
+    [
+     "Find patterns in notes",
+     "Write clear findings",
+     "Turn findings into design changes"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Motion Graphics With After Effects",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Create motion graphics for titles, logos and explainers in Adobe After Effects. You will use keyframes, shape layers and simple effects.",
+  "m": [
+   [
+    "Learn After Effects basics",
+    [
+     "The workspace and timeline",
+     "Compositions and layers",
+     "Set keyframes"
+    ]
+   ],
+   [
+    "Create motion graphics",
+    [
+     "Animate shape layers",
+     "Animate a logo reveal",
+     "Use easing with the graph editor"
+    ]
+   ],
+   [
+    "Build an explainer clip",
+    [
+     "Plan an animated explainer",
+     "Add animated captions",
+     "Render for social media"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Directing a Short Film With Deaf Actors",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Plan, direct and edit a short film with Deaf actors and crew. You will manage a shoot and communicate on set with visual signals.",
+  "m": [
+   [
+    "Prepare the film",
+    [
+     "Write a short script",
+     "Cast Deaf actors",
+     "Plan shots with a shot list"
+    ]
+   ],
+   [
+    "Direct on set",
+    [
+     "Use visual cues for action",
+     "Work with interpreters on set",
+     "Film signing clearly"
+    ]
+   ],
+   [
+    "Finish the film",
+    [
+     "Edit for signing rhythm",
+     "Add open captions",
+     "Submit to film festivals"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Freelancing as a Designer or Video Editor",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Find clients, set prices and deliver creative work as a freelancer. You will write proposals and handle feedback in writing.",
+  "m": [
+   [
+    "Find paying clients",
+    [
+     "Choose your service",
+     "Use Upwork and Fiverr",
+     "Find local clients in your city"
+    ]
+   ],
+   [
+    "Price and agree work",
+    [
+     "Set prices per project",
+     "Write a clear proposal",
+     "Use a simple contract"
+    ]
+   ],
+   [
+    "Deliver and get paid",
+    [
+     "Share drafts and collect feedback",
+     "Limit revision rounds",
+     "Send invoices and follow up"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Advanced Video Editing With DaVinci Resolve",
+  "c": "Design and creative media",
+  "l": "Advanced",
+  "d": "Edit longer videos in DaVinci Resolve with multicam, audio sync and colour. You will deliver a finished film for web and screens.",
+  "m": [
+   [
+    "Organise a large project",
+    [
+     "Import and sort media",
+     "Use bins and metadata",
+     "Create a rough cut"
+    ]
+   ],
+   [
+    "Edit with advanced tools",
+    [
+     "Sync multicam footage",
+     "Use trim tools",
+     "Add subtitles in Resolve"
+    ]
+   ],
+   [
+    "Deliver the finished film",
+    [
+     "Grade the final edit",
+     "Mix audio levels",
+     "Export for web and TV"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Deaf Art and Visual Culture",
+  "c": "Design and creative media",
+  "l": "All levels",
+  "d": "Explore Deaf art, De'VIA, sign poetry and visual storytelling from around the world. You will create a piece that shows your own experience.",
+  "m": [
+   [
+    "Discover Deaf art",
+    [
+     "What De'VIA is",
+     "Famous Deaf artists",
+     "Deaf artists in Africa"
+    ]
+   ],
+   [
+    "Explore visual culture",
+    [
+     "Sign language poetry",
+     "Deaf theatre and film",
+     "Visual vernacular storytelling"
+    ]
+   ],
+   [
+    "Create your own piece",
+    [
+     "Choose your theme",
+     "Pick your medium",
+     "Share your work with the community"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Design Words Explained With Sign Vocabulary",
+  "c": "Design and creative media",
+  "l": "All levels",
+  "d": "Learn common design, photo and video words with clear examples. You will understand words like layout, contrast, resolution and render.",
+  "m": [
+   [
+    "Words about design",
+    [
+     "Layout, grid and margin",
+     "Contrast and hierarchy",
+     "Font, typeface and weight"
+    ]
+   ],
+   [
+    "Words about photos",
+    [
+     "Exposure and focus",
+     "Resolution and pixels",
+     "Crop and aspect ratio"
+    ]
+   ],
+   [
+    "Words about video",
+    [
+     "Frame rate and clip",
+     "Transition and cut",
+     "Render and export"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using AI Image Tools Responsibly",
+  "c": "Design and creative media",
+  "l": "All levels",
+  "d": "Use AI image and video tools for ideas and drafts in a fair and honest way. You will label AI work and respect artists and real people.",
+  "m": [
+   [
+    "Know AI image tools",
+    [
+     "How AI image tools work",
+     "Popular tools and costs",
+     "Write clear image prompts"
+    ]
+   ],
+   [
+    "Use AI images fairly",
+    [
+     "Label AI made images",
+     "Never fake real people",
+     "Respect artists and copyright"
+    ]
+   ],
+   [
+    "Mix AI with your own skills",
+    [
+     "Use AI for mood boards",
+     "Edit AI drafts by hand",
+     "Know when to hire a person"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Creative Careers for Deaf Creators",
+  "c": "Design and creative media",
+  "l": "All levels",
+  "d": "Explore paid careers in design, photo, video and animation. You will see real paths, needed skills and ways to find first clients.",
+  "m": [
+   [
+    "Explore creative jobs",
+    [
+     "Graphic designer and illustrator",
+     "Photographer and video editor",
+     "UI designer and animator"
+    ]
+   ],
+   [
+    "Build the right skills",
+    [
+     "Free and low cost courses",
+     "Practice with real projects",
+     "Learn from Deaf mentors"
+    ]
+   ],
+   [
+    "Get your first work",
+    [
+     "Build a small portfolio",
+     "Offer work to local businesses",
+     "Join creative communities online"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Finding a Good Business Idea",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Find business ideas that match your skills and solve real problems. You will test an idea by talking to possible customers.",
+  "m": [
+   [
+    "Look for problems to solve",
+    [
+     "Notice daily problems around you",
+     "List your skills and interests",
+     "Match skills to problems"
+    ]
+   ],
+   [
+    "Choose your best idea",
+    [
+     "Compare ideas with a simple table",
+     "Check if people will pay",
+     "Start with little money"
+    ]
+   ],
+   [
+    "Test the idea quickly",
+    [
+     "Talk to ten possible customers",
+     "Make a small test offer",
+     "Decide to go or change"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Knowing Your Customers",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Find out who your customers are and what they need. You will describe your main customer and ask good questions in writing or sign.",
+  "m": [
+   [
+    "Describe your customer",
+    [
+     "Age, place and needs",
+     "Why they buy",
+     "Where they spend time"
+    ]
+   ],
+   [
+    "Ask customers questions",
+    [
+     "Write simple survey questions",
+     "Interview customers with an interpreter",
+     "Listen for real problems"
+    ]
+   ],
+   [
+    "Use what you learn",
+    [
+     "Change your product",
+     "Improve your message",
+     "Keep a customer notes book"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Pricing Your Product or Service",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Set prices that cover costs and still attract customers. You will work out cost per item and compare prices in your market.",
+  "m": [
+   [
+    "Know your costs",
+    [
+     "Material and product costs",
+     "Transport and data costs",
+     "Your own time has value"
+    ]
+   ],
+   [
+    "Set a fair price",
+    [
+     "Add profit to costs",
+     "Compare competitor prices",
+     "Price services by hour or job"
+    ]
+   ],
+   [
+    "Change prices wisely",
+    [
+     "Tell customers about price changes",
+     "Offer bundles instead of discounts",
+     "Review prices when costs rise"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Keeping Simple Business Records",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Record sales, costs and stock in a notebook or spreadsheet. You will know each week if your business is making money.",
+  "m": [
+   [
+    "Why records matter",
+    [
+     "Know if you make profit",
+     "Keep business and personal money apart",
+     "Show records to lenders"
+    ]
+   ],
+   [
+    "Record money in and out",
+    [
+     "Write down every sale",
+     "Keep receipts for costs",
+     "Use a simple cash book"
+    ]
+   ],
+   [
+    "Check your business weekly",
+    [
+     "Add up sales and costs",
+     "Count your stock",
+     "Spot problems early"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Starting a Business With Little Money",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Start small with the money and tools you already have. You will plan a low cost start and grow step by step with profits.",
+  "m": [
+   [
+    "Use what you have",
+    [
+     "List your tools and skills",
+     "Use your phone as your office",
+     "Start from home"
+    ]
+   ],
+   [
+    "Keep start costs low",
+    [
+     "Buy stock in small amounts",
+     "Take preorders before buying",
+     "Share tools and space"
+    ]
+   ],
+   [
+    "Grow with profits",
+    [
+     "Put profit back into stock",
+     "Add one product at a time",
+     "Avoid early loans"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Selling on WhatsApp Business",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Set up WhatsApp Business with a catalogue, labels and quick replies. You will serve customers faster and keep chats organised.",
+  "m": [
+   [
+    "Set up WhatsApp Business",
+    [
+     "Create a business profile",
+     "Add business hours and address",
+     "Build a product catalogue"
+    ]
+   ],
+   [
+    "Talk to customers fast",
+    [
+     "Create quick replies",
+     "Set greeting and away messages",
+     "Use labels to sort chats"
+    ]
+   ],
+   [
+    "Sell more with status",
+    [
+     "Post products on status",
+     "Share catalogue links",
+     "Collect payment details safely"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing Clear Messages to Customers",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Write short, polite and clear messages to customers in English. You will answer questions, confirm orders and handle delays in writing.",
+  "m": [
+   [
+    "Write good customer messages",
+    [
+     "Greet customers politely",
+     "Use short clear sentences",
+     "Check spelling before sending"
+    ]
+   ],
+   [
+    "Handle common messages",
+    [
+     "Answer price questions",
+     "Confirm orders and delivery",
+     "Explain delays honestly"
+    ]
+   ],
+   [
+    "Keep a good reputation",
+    [
+     "Reply within a set time",
+     "Use message templates",
+     "Thank customers after sales"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Registering a Business Name With CAC",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Register a business name with the Corporate Affairs Commission in Nigeria online. You will know the documents, steps and fees to expect.",
+  "m": [
+   [
+    "Know your options",
+    [
+     "Business name or company",
+     "Benefits of registering",
+     "Choose a good name"
+    ]
+   ],
+   [
+    "Register online",
+    [
+     "Create a CAC portal account",
+     "Search and reserve a name",
+     "Fill the form and pay"
+    ]
+   ],
+   [
+    "After registration",
+    [
+     "Get your certificate",
+     "Open a business bank account",
+     "File annual returns on time"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Marketing Your Business on Social Media",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Promote your business on Facebook, Instagram and TikTok without big spending. You will post regularly and turn followers into buyers.",
+  "m": [
+   [
+    "Choose your platforms",
+    [
+     "Where your customers are",
+     "Set up business pages",
+     "Write a clear bio"
+    ]
+   ],
+   [
+    "Create posts that sell",
+    [
+     "Show products in use",
+     "Share customer reviews",
+     "Post short videos with captions"
+    ]
+   ],
+   [
+    "Grow your followers",
+    [
+     "Post on a regular schedule",
+     "Reply to comments fast",
+     "Work with local influencers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Customer Service in Writing",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Give excellent customer service through chat, email and text. You will handle complaints calmly and keep customers coming back.",
+  "m": [
+   [
+    "Set service standards",
+    [
+     "Decide your reply time",
+     "Be polite and clear",
+     "Tell customers you are Deaf if you choose"
+    ]
+   ],
+   [
+    "Handle complaints",
+    [
+     "Say sorry and listen",
+     "Offer a fair solution",
+     "Follow up after solving"
+    ]
+   ],
+   [
+    "Build loyal customers",
+    [
+     "Remember regular customers",
+     "Ask for feedback",
+     "Reward repeat buyers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Separating Business and Personal Money",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Keep business money apart from home money so you can see real profit. You will pay yourself a set amount and avoid money leaks.",
+  "m": [
+   [
+    "Know why to separate money",
+    [
+     "Mixed money hides losses",
+     "Family requests and business cash",
+     "Records for loans and tax"
+    ]
+   ],
+   [
+    "Set up separate accounts",
+    [
+     "Open a business account",
+     "Use a separate mobile wallet",
+     "Label every transfer"
+    ]
+   ],
+   [
+    "Pay yourself fairly",
+    [
+     "Set a monthly salary",
+     "Leave cash for stock",
+     "Save for slow months"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Buying Stock and Managing Suppliers",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Choose good suppliers, buy the right amount of stock and avoid waste. You will negotiate in writing and track stock levels.",
+  "m": [
+   [
+    "Find good suppliers",
+    [
+     "Compare markets and suppliers",
+     "Check quality before buying",
+     "Ask other traders for advice"
+    ]
+   ],
+   [
+    "Buy the right amount",
+    [
+     "Know what sells fast",
+     "Avoid buying too much",
+     "Store stock safely"
+    ]
+   ],
+   [
+    "Work with suppliers",
+    [
+     "Negotiate prices in writing",
+     "Ask for credit terms",
+     "Keep supplier contact records"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Taking Payments Safely",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Accept bank transfers, POS and mobile money safely. You will spot fake payment alerts and confirm money before giving goods.",
+  "m": [
+   [
+    "Choose payment methods",
+    [
+     "Bank transfer and USSD",
+     "POS terminals",
+     "Mobile money wallets"
+    ]
+   ],
+   [
+    "Confirm payments",
+    [
+     "Check your bank app not SMS",
+     "Spot fake transfer receipts",
+     "Wait for money before delivery"
+    ]
+   ],
+   [
+    "Keep payment records",
+    [
+     "Match payments to orders",
+     "Save transaction references",
+     "Handle refunds fairly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Delivering Orders to Customers",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Plan safe and reliable delivery for local and distant customers. You will pack well, use dispatch riders and track orders.",
+  "m": [
+   [
+    "Plan delivery options",
+    [
+     "Pickup, dispatch riders and parks",
+     "Delivery fees and who pays",
+     "Delivery areas and times"
+    ]
+   ],
+   [
+    "Pack orders well",
+    [
+     "Choose strong packaging",
+     "Label orders clearly",
+     "Add a thank you note"
+    ]
+   ],
+   [
+    "Track and confirm",
+    [
+     "Share tracking details",
+     "Confirm delivery with customers",
+     "Handle lost or damaged items"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Running a Business as a Deaf Entrepreneur",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Plan how to communicate with customers, suppliers and officials as a Deaf business owner. You will use tools and turn your identity into strength.",
+  "m": [
+   [
+    "Plan communication tools",
+    [
+     "Text, email and video calls",
+     "Book interpreters for big meetings",
+     "Use signs and notes at your shop"
+    ]
+   ],
+   [
+    "Handle common barriers",
+    [
+     "Phone only suppliers",
+     "Banks and government offices",
+     "Customers who do not sign"
+    ]
+   ],
+   [
+    "Use your strengths",
+    [
+     "Serve the Deaf community",
+     "Visual skills in business",
+     "Connect with Deaf business networks"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing a One Page Business Plan",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Write a simple one page plan for your business idea. You will describe customers, products, costs and goals in clear words.",
+  "m": [
+   [
+    "Describe your business",
+    [
+     "What you sell",
+     "Who buys from you",
+     "Why they choose you"
+    ]
+   ],
+   [
+    "Plan the numbers",
+    [
+     "Start up costs",
+     "Monthly costs and sales",
+     "When you will make profit"
+    ]
+   ],
+   [
+    "Set goals and steps",
+    [
+     "Three month goals",
+     "Tasks for each week",
+     "Review the plan monthly"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Joining or Starting a Cooperative",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Learn how cooperatives help members buy, sell and save together. You will know the steps to join or register a cooperative in Nigeria.",
+  "m": [
+   [
+    "Understand cooperatives",
+    [
+     "What a cooperative is",
+     "Types of cooperatives",
+     "Benefits for Deaf members"
+    ]
+   ],
+   [
+    "Join a cooperative",
+    [
+     "Find a trusted cooperative",
+     "Read the rules and bylaws",
+     "Pay dues and shares"
+    ]
+   ],
+   [
+    "Start a cooperative",
+    [
+     "Gather founding members",
+     "Write bylaws together",
+     "Register with the state cooperative office"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Selling Online With Jumia and Marketplaces",
+  "c": "Entrepreneurship",
+  "l": "Beginner",
+  "d": "Open a seller account on online marketplaces like Jumia, Jiji and Instagram Shops. You will list products and manage orders.",
+  "m": [
+   [
+    "Choose a marketplace",
+    [
+     "Jumia, Jiji and Konga",
+     "Fees and rules",
+     "Match products to platform"
+    ]
+   ],
+   [
+    "List your products",
+    [
+     "Take clear product photos",
+     "Write good product descriptions",
+     "Set prices with fees included"
+    ]
+   ],
+   [
+    "Manage online orders",
+    [
+     "Process new orders",
+     "Handle returns",
+     "Read and answer reviews"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building a Simple Business Website",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Build a simple website for your business with a free tool. You will add products, contact details and a WhatsApp button.",
+  "m": [
+   [
+    "Plan your website",
+    [
+     "Decide the main pages",
+     "Choose a domain name",
+     "Pick a website builder"
+    ]
+   ],
+   [
+    "Build the pages",
+    [
+     "Write a clear home page",
+     "Add products and prices",
+     "Add contact and chat buttons"
+    ]
+   ],
+   [
+    "Get visitors",
+    [
+     "Add your site to Google Business",
+     "Share links on social media",
+     "Check visitor numbers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Profit and Cash Flow",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Read a simple profit and loss statement and plan cash flow. You will avoid running out of money even when sales are good.",
+  "m": [
+   [
+    "Understand profit",
+    [
+     "Revenue, costs and profit",
+     "Gross profit and net profit",
+     "Build a monthly profit report"
+    ]
+   ],
+   [
+    "Understand cash flow",
+    [
+     "Profit is not cash",
+     "Money owed to you",
+     "Timing of bills"
+    ]
+   ],
+   [
+    "Plan your cash",
+    [
+     "Make a cash flow forecast",
+     "Keep a cash buffer",
+     "Chase late payments"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Getting Paid on Time by Clients",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Send clear invoices, set payment terms and follow up on late payments. You will keep good relationships while protecting your cash.",
+  "m": [
+   [
+    "Set clear terms",
+    [
+     "Ask for deposits",
+     "Set due dates",
+     "Write terms on every invoice"
+    ]
+   ],
+   [
+    "Send good invoices",
+    [
+     "Include all key details",
+     "Use free invoice apps",
+     "Number invoices in order"
+    ]
+   ],
+   [
+    "Follow up politely",
+    [
+     "Send friendly reminders",
+     "Escalate firmly in writing",
+     "Stop work for unpaid clients"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Branding Your Small Business",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Create a clear brand name, look and message for your business. You will use the same brand across posts, packaging and signs.",
+  "m": [
+   [
+    "Define your brand",
+    [
+     "Brand promise in one line",
+     "Brand personality",
+     "What makes you different"
+    ]
+   ],
+   [
+    "Create your brand look",
+    [
+     "Logo and colours",
+     "Packaging style",
+     "Shop signs and labels"
+    ]
+   ],
+   [
+    "Use your brand everywhere",
+    [
+     "Social media profiles",
+     "Business cards and receipts",
+     "Customer messages"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Paid Advertising on Facebook and Instagram",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Run small paid ads on Facebook and Instagram and measure results. You will set a budget, target the right people and stop weak ads.",
+  "m": [
+   [
+    "Plan your ad",
+    [
+     "Choose one goal",
+     "Pick your audience",
+     "Set a daily budget"
+    ]
+   ],
+   [
+    "Create the ad",
+    [
+     "Use a strong image or video",
+     "Write short ad text",
+     "Add captions to video ads"
+    ]
+   ],
+   [
+    "Measure results",
+    [
+     "Read reach and clicks",
+     "Work out cost per sale",
+     "Stop ads that do not work"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Managing Staff and Helpers",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Hire, train and manage staff or apprentices in a small business. You will set clear tasks, pay fairly and communicate across hearing and Deaf staff.",
+  "m": [
+   [
+    "Hire the right people",
+    [
+     "Write a simple job description",
+     "Interview with clear questions",
+     "Check references"
+    ]
+   ],
+   [
+    "Train and guide staff",
+    [
+     "Write task checklists",
+     "Show tasks step by step",
+     "Set simple rules"
+    ]
+   ],
+   [
+    "Keep staff motivated",
+    [
+     "Pay on time",
+     "Give feedback in writing",
+     "Include everyone in meetings"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Loans and Grants for Small Businesses",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Compare loans, grants and support schemes for small businesses in Nigeria. You will prepare documents and avoid unfair lenders.",
+  "m": [
+   [
+    "Know funding options",
+    [
+     "Savings and family support",
+     "Microfinance loans",
+     "Grants and competitions"
+    ]
+   ],
+   [
+    "Prepare to apply",
+    [
+     "Business records and plan",
+     "BVN, NIN and bank statements",
+     "Write a strong application"
+    ]
+   ],
+   [
+    "Borrow safely",
+    [
+     "Understand interest and fees",
+     "Avoid illegal loan apps",
+     "Plan loan repayments"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Tax Basics for Small Business Owners",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Understand business taxes, TIN and simple filing in Nigeria. You will keep records that make tax easy and avoid penalties.",
+  "m": [
+   [
+    "Know your tax duties",
+    [
+     "Get a Tax Identification Number",
+     "Taxes for small businesses",
+     "Small business exemptions"
+    ]
+   ],
+   [
+    "Keep tax records",
+    [
+     "Record income and costs",
+     "Keep receipts safely",
+     "Calculate tax owed"
+    ]
+   ],
+   [
+    "File and pay tax",
+    [
+     "File returns online",
+     "Pay on time",
+     "Ask a tax adviser when unsure"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Growing Sales With Repeat Customers",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Keep customers coming back with loyalty offers and follow ups. You will build a customer list and send useful messages.",
+  "m": [
+   [
+    "Know your best customers",
+    [
+     "Build a customer list",
+     "Track what they buy",
+     "Find your top ten customers"
+    ]
+   ],
+   [
+    "Keep in touch",
+    [
+     "Send broadcast messages",
+     "Share new products first",
+     "Ask for feedback"
+    ]
+   ],
+   [
+    "Reward loyalty",
+    [
+     "Simple loyalty cards",
+     "Referral rewards",
+     "Special days and birthday offers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Negotiating Deals in Writing",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Prepare for and lead negotiations with suppliers and clients by text, email or with an interpreter. You will reach fair agreements.",
+  "m": [
+   [
+    "Prepare to negotiate",
+    [
+     "Know your lowest price",
+     "Learn about the other side",
+     "Plan your offer"
+    ]
+   ],
+   [
+    "Negotiate clearly",
+    [
+     "Make the first offer",
+     "Trade instead of giving discounts",
+     "Use written notes in meetings"
+    ]
+   ],
+   [
+    "Close the deal",
+    [
+     "Confirm the agreement in writing",
+     "Check the terms",
+     "Keep good relationships"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Scaling Your Business to New Markets",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Grow from one location to more cities or online markets. You will test new markets, build systems and manage risk as you grow.",
+  "m": [
+   [
+    "Know when to grow",
+    [
+     "Signs your business is ready",
+     "Check your cash and systems",
+     "Pick one new market"
+    ]
+   ],
+   [
+    "Build systems for growth",
+    [
+     "Write standard procedures",
+     "Train team leaders",
+     "Use simple software"
+    ]
+   ],
+   [
+    "Manage growth risks",
+    [
+     "Watch cash flow closely",
+     "Protect quality",
+     "Plan for problems"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Registering a Limited Company in Nigeria",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Register a private limited company with CAC and meet ongoing duties. You will understand shares, directors and annual returns.",
+  "m": [
+   [
+    "Choose a company structure",
+    [
+     "Business name versus limited company",
+     "Directors and shareholders",
+     "Share capital basics"
+    ]
+   ],
+   [
+    "Register the company",
+    [
+     "Reserve the name",
+     "Complete incorporation forms",
+     "Get certificate and status report"
+    ]
+   ],
+   [
+    "Meet ongoing duties",
+    [
+     "File annual returns",
+     "Keep company records",
+     "Register for tax"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Raising Investment for Your Startup",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Prepare to raise money from investors for a growing business. You will build a pitch deck and understand equity in simple terms.",
+  "m": [
+   [
+    "Know investment options",
+    [
+     "Angel investors",
+     "Venture capital",
+     "Impact investors"
+    ]
+   ],
+   [
+    "Prepare your pitch",
+    [
+     "Build a pitch deck",
+     "Know your numbers",
+     "Practise with an interpreter"
+    ]
+   ],
+   [
+    "Understand deals",
+    [
+     "Equity in simple words",
+     "Read a term sheet",
+     "Get legal advice"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Exporting Products From Nigeria",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Learn the steps to sell Nigerian products to buyers abroad. You will understand export rules, payments and shipping basics.",
+  "m": [
+   [
+    "Plan to export",
+    [
+     "Pick products with demand abroad",
+     "Research target countries",
+     "Register as an exporter"
+    ]
+   ],
+   [
+    "Meet export rules",
+    [
+     "NEPC registration",
+     "Product standards and labels",
+     "Export documents"
+    ]
+   ],
+   [
+    "Ship and get paid",
+    [
+     "Choose shipping methods",
+     "Receive foreign payments safely",
+     "Use AfCFTA trade rules"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building a Social Enterprise",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Build a business that makes profit and solves a social problem, such as Deaf inclusion. You will measure impact and find partners.",
+  "m": [
+   [
+    "Design a social enterprise",
+    [
+     "Choose a social problem",
+     "Plan a business model",
+     "Balance profit and impact"
+    ]
+   ],
+   [
+    "Measure your impact",
+    [
+     "Set impact goals",
+     "Collect impact data",
+     "Write impact stories"
+    ]
+   ],
+   [
+    "Find partners and funding",
+    [
+     "Work with NGOs",
+     "Apply for impact grants",
+     "Report to funders"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing Contracts and Agreements for Business",
+  "c": "Entrepreneurship",
+  "l": "Advanced",
+  "d": "Understand the key parts of simple business contracts. You will read agreements carefully and know when to get legal help.",
+  "m": [
+   [
+    "Know contract basics",
+    [
+     "What makes a contract",
+     "Written versus spoken agreements",
+     "Key contract terms"
+    ]
+   ],
+   [
+    "Read contracts carefully",
+    [
+     "Payment and delivery terms",
+     "Cancellation rules",
+     "Hidden risks"
+    ]
+   ],
+   [
+    "Use contracts well",
+    [
+     "Use simple templates",
+     "Sign and store contracts",
+     "Get a lawyer for big deals"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Business Words Explained With Sign Vocabulary",
+  "c": "Entrepreneurship",
+  "l": "All levels",
+  "d": "Learn common business words with clear examples. You will understand profit, capital, invoice, stock, margin and more.",
+  "m": [
+   [
+    "Words about money in business",
+    [
+     "Capital and revenue",
+     "Profit and loss",
+     "Margin and markup"
+    ]
+   ],
+   [
+    "Words about selling",
+    [
+     "Customer and market",
+     "Invoice and receipt",
+     "Stock and supplier"
+    ]
+   ],
+   [
+    "Words about business rules",
+    [
+     "Registration and license",
+     "Tax and TIN",
+     "Contract and agreement"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Stories of Successful Deaf Entrepreneurs",
+  "c": "Entrepreneurship",
+  "l": "All levels",
+  "d": "Learn from Deaf business owners in Nigeria and around the world. You will see how they started, faced barriers and grew.",
+  "m": [
+   [
+    "Deaf business stories",
+    [
+     "Deaf owned shops and services",
+     "Deaf creators online",
+     "Deaf founders abroad"
+    ]
+   ],
+   [
+    "Lessons from their paths",
+    [
+     "How they started small",
+     "How they faced barriers",
+     "How they found customers"
+    ]
+   ],
+   [
+    "Plan your own path",
+    [
+     "Pick a lesson to use",
+     "Find a mentor",
+     "Set your first goal"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Avoiding Business Scams and Fraud",
+  "c": "Entrepreneurship",
+  "l": "All levels",
+  "d": "Protect your business from fake buyers, fake suppliers and payment tricks. You will check people and payments before you trust them.",
+  "m": [
+   [
+    "Know common scams",
+    [
+     "Fake payment alerts",
+     "Fake suppliers asking for deposits",
+     "Advance fee offers"
+    ]
+   ],
+   [
+    "Check before you trust",
+    [
+     "Verify business registration on CAC",
+     "Check reviews and references",
+     "Meet in safe places"
+    ]
+   ],
+   [
+    "Respond to fraud",
+    [
+     "Stop and save evidence",
+     "Report to your bank",
+     "Report to the police"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using Free Digital Tools to Run a Business",
+  "c": "Entrepreneurship",
+  "l": "All levels",
+  "d": "Use free apps for bookkeeping, design, scheduling and communication. You will build a simple toolkit that saves time each day.",
+  "m": [
+   [
+    "Tools for money",
+    [
+     "Free bookkeeping apps",
+     "Invoice apps",
+     "Spreadsheet templates"
+    ]
+   ],
+   [
+    "Tools for marketing",
+    [
+     "Canva for posts",
+     "Meta Business Suite",
+     "Google Business Profile"
+    ]
+   ],
+   [
+    "Tools for organising",
+    [
+     "Google Calendar",
+     "Trello task boards",
+     "Cloud storage"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Getting Found With Google Business Profile",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Set up and grow a free Google Business Profile so local customers find you. You will add photos, answer reviews and track views.",
+  "m": [
+   [
+    "Set up your profile",
+    [
+     "Create and verify the profile",
+     "Choose the right category",
+     "Add hours and contact options"
+    ]
+   ],
+   [
+    "Make the profile attractive",
+    [
+     "Add clear photos",
+     "Write a short description",
+     "Post updates and offers"
+    ]
+   ],
+   [
+    "Use reviews and data",
+    [
+     "Ask happy customers for reviews",
+     "Reply to every review",
+     "Read profile view numbers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Managing Stock With Simple Software",
+  "c": "Entrepreneurship",
+  "l": "Intermediate",
+  "d": "Track stock with a spreadsheet or free inventory app. You will know what to reorder, reduce losses and plan for busy seasons.",
+  "m": [
+   [
+    "Set up stock tracking",
+    [
+     "List every product with a code",
+     "Record stock in and out",
+     "Choose a free inventory app"
+    ]
+   ],
+   [
+    "Control stock levels",
+    [
+     "Set reorder levels",
+     "Find slow moving items",
+     "Stop theft and losses"
+    ]
+   ],
+   [
+    "Plan for busy seasons",
+    [
+     "Use past sales to plan",
+     "Order early for festive seasons",
+     "Clear old stock with offers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making Your First Monthly Budget",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Plan how to use your money each month with a simple budget. You will list income and costs and decide what to spend and save.",
+  "m": [
+   [
+    "Know your money",
+    [
+     "List all your income",
+     "List your fixed costs",
+     "Track daily spending for a week"
+    ]
+   ],
+   [
+    "Build the budget",
+    [
+     "Needs, wants and savings",
+     "Use the 50 30 20 idea",
+     "Write the budget on paper or phone"
+    ]
+   ],
+   [
+    "Stick to the budget",
+    [
+     "Check spending every week",
+     "Adjust when prices change",
+     "Plan for irregular income"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Saving Money Step by Step",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Build a saving habit even with small or irregular income. You will set savings goals and pick safe places to keep your savings.",
+  "m": [
+   [
+    "Start a saving habit",
+    [
+     "Pay yourself first",
+     "Save small amounts daily",
+     "Cut one unneeded cost"
+    ]
+   ],
+   [
+    "Set savings goals",
+    [
+     "Short and long term goals",
+     "Work out how much to save",
+     "Track your progress"
+    ]
+   ],
+   [
+    "Choose where to save",
+    [
+     "Bank savings accounts",
+     "Savings apps and fixed savings",
+     "Contribution groups like ajo and esusu"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using Banking Apps Safely",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Use your bank's mobile app to check balances, transfer money and pay bills. You will protect your account from fraud.",
+  "m": [
+   [
+    "Set up your banking app",
+    [
+     "Download from the official store",
+     "Create a strong PIN",
+     "Turn on biometric login"
+    ]
+   ],
+   [
+    "Use the app every day",
+    [
+     "Check your balance and history",
+     "Transfer money correctly",
+     "Pay bills and buy airtime"
+    ]
+   ],
+   [
+    "Keep your account safe",
+    [
+     "Never share OTP or PIN",
+     "Log out on shared phones",
+     "Report a lost phone fast"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding BVN and NIN for Banking",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Learn what your BVN and NIN are, why banks need them and how to keep them safe. You will fix common BVN and NIN problems.",
+  "m": [
+   [
+    "Know your BVN and NIN",
+    [
+     "What BVN means",
+     "What NIN means",
+     "Why banks link them"
+    ]
+   ],
+   [
+    "Enrol and check your details",
+    [
+     "Enrol for BVN at a bank",
+     "Get your NIN from NIMC",
+     "Check your BVN with USSD"
+    ]
+   ],
+   [
+    "Protect your identity numbers",
+    [
+     "Who can ask for your BVN",
+     "Fraud using stolen BVN",
+     "Fix wrong details on records"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Avoiding Money Scams and Fraud",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Recognise common scams such as fake alerts, Ponzi schemes and phishing messages. You will protect your money and report fraud.",
+  "m": [
+   [
+    "Know common scams",
+    [
+     "Fake alerts and fake receipts",
+     "Ponzi and investment schemes",
+     "Phishing texts and calls"
+    ]
+   ],
+   [
+    "Spot the warning signs",
+    [
+     "Promises of quick high returns",
+     "Pressure to act fast",
+     "Requests for PIN or OTP"
+    ]
+   ],
+   [
+    "Act if you are scammed",
+    [
+     "Call your bank at once",
+     "Report to the police and EFCC",
+     "Warn friends and family"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Mobile Money and Digital Wallets",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Use mobile money and digital wallets like OPay, PalmPay and Moniepoint safely. You will send, receive and cash out money.",
+  "m": [
+   [
+    "Understand mobile money",
+    [
+     "What a digital wallet is",
+     "Licensed providers in Nigeria",
+     "Wallet limits and tiers"
+    ]
+   ],
+   [
+    "Use a wallet",
+    [
+     "Open and verify a wallet",
+     "Send and receive money",
+     "Cash out with agents"
+    ]
+   ],
+   [
+    "Stay safe with wallets",
+    [
+     "Check fees before sending",
+     "Keep transaction records",
+     "Handle failed transfers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using USSD Codes for Banking",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Bank without data using USSD codes on any phone. You will check balances, transfer money and buy airtime with short codes.",
+  "m": [
+   [
+    "Learn how USSD works",
+    [
+     "What USSD codes are",
+     "Find your bank's code",
+     "Register your line"
+    ]
+   ],
+   [
+    "Do daily banking with USSD",
+    [
+     "Check your balance",
+     "Transfer money",
+     "Buy airtime and data"
+    ]
+   ],
+   [
+    "Use USSD safely",
+    [
+     "Watch USSD charges",
+     "Block your account with USSD",
+     "Protect your SIM card"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Needs Versus Wants in Spending",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Tell the difference between needs and wants and spend with a plan. You will reduce impulse buying and pressure from others.",
+  "m": [
+   [
+    "Know needs and wants",
+    [
+     "Basic needs for living",
+     "Wants that can wait",
+     "Grey areas in spending"
+    ]
+   ],
+   [
+    "Control impulse spending",
+    [
+     "Wait a day before buying",
+     "Make a shopping list",
+     "Unsubscribe from sales messages"
+    ]
+   ],
+   [
+    "Handle social pressure",
+    [
+     "Say no to spending politely",
+     "Plan for celebrations",
+     "Talk about money with family"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Setting Money Goals That Work",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Set clear money goals for the short and long term. You will break big goals into monthly steps and track your progress.",
+  "m": [
+   [
+    "Choose your goals",
+    [
+     "Dreams versus goals",
+     "Emergency, education and home goals",
+     "Put goals in order"
+    ]
+   ],
+   [
+    "Plan each goal",
+    [
+     "Set the amount and date",
+     "Work out monthly savings",
+     "Write your goal plan"
+    ]
+   ],
+   [
+    "Track and adjust goals",
+    [
+     "Review goals each month",
+     "Celebrate small wins",
+     "Change plans when life changes"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building an Emergency Fund",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Save money for emergencies like illness, job loss or repairs. You will set a target and keep the money safe but easy to reach.",
+  "m": [
+   [
+    "Know why you need one",
+    [
+     "Emergencies happen to everyone",
+     "Avoid debt in emergencies",
+     "How much to aim for"
+    ]
+   ],
+   [
+    "Build the fund",
+    [
+     "Start with a small target",
+     "Add money every payday",
+     "Use windfalls wisely"
+    ]
+   ],
+   [
+    "Use the fund wisely",
+    [
+     "Decide what counts as emergency",
+     "Refill after using",
+     "Keep it separate from spending"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Loans and Interest",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Learn how loans work, how interest adds to cost and how to compare offers. You will know the questions to ask before you borrow.",
+  "m": [
+   [
+    "Know how loans work",
+    [
+     "Principal, interest and term",
+     "Simple and compound interest",
+     "Fees and hidden costs"
+    ]
+   ],
+   [
+    "Compare loan offers",
+    [
+     "Monthly versus yearly rates",
+     "Total cost of a loan",
+     "Read the loan agreement"
+    ]
+   ],
+   [
+    "Borrow only when wise",
+    [
+     "Good debt and bad debt",
+     "Can you repay on time",
+     "Alternatives to borrowing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Staying Safe With Loan Apps",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Understand how digital loan apps work in Nigeria and their risks. You will check approved lenders and protect your contacts and data.",
+  "m": [
+   [
+    "Know how loan apps work",
+    [
+     "Quick loans with high costs",
+     "Short repayment periods",
+     "Data they collect from phones"
+    ]
+   ],
+   [
+    "Check lenders first",
+    [
+     "Find FCCPC approved lenders",
+     "Read app permissions",
+     "Read reviews and complaints"
+    ]
+   ],
+   [
+    "Handle problems",
+    [
+     "Report harassment and shaming",
+     "Protect your contacts list",
+     "Plan to repay and stop borrowing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Reading Your Bank Statement",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Read a bank statement and understand each line. You will spot charges, check for errors and use statements for planning.",
+  "m": [
+   [
+    "Get your statement",
+    [
+     "Download from your banking app",
+     "Request a stamped statement",
+     "Choose the date range"
+    ]
+   ],
+   [
+    "Read the lines",
+    [
+     "Credits and debits",
+     "Opening and closing balance",
+     "Bank charges and stamp duty"
+    ]
+   ],
+   [
+    "Use your statement",
+    [
+     "Spot unknown transactions",
+     "Dispute errors with the bank",
+     "Track spending patterns"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Money Words Explained With Sign Vocabulary",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Learn common money words with clear examples. You will understand words like interest, debit, credit, inflation and budget.",
+  "m": [
+   [
+    "Words about banking",
+    [
+     "Account, deposit and withdrawal",
+     "Debit and credit",
+     "Transfer and balance"
+    ]
+   ],
+   [
+    "Words about borrowing",
+    [
+     "Loan and interest",
+     "Collateral and guarantor",
+     "Default and repayment"
+    ]
+   ],
+   [
+    "Words about the economy",
+    [
+     "Inflation and prices",
+     "Exchange rate",
+     "Tax and deductions"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Talking About Money With Family",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Talk about money with a partner, parents or children in a calm way. You will agree on shared costs and teach children about money.",
+  "m": [
+   [
+    "Prepare for money talks",
+    [
+     "Choose a good time",
+     "Know your own numbers",
+     "Use clear written notes"
+    ]
+   ],
+   [
+    "Agree on shared money",
+    [
+     "Share household costs fairly",
+     "Plan support for relatives",
+     "Make joint decisions"
+    ]
+   ],
+   [
+    "Teach children about money",
+    [
+     "Give small pocket money",
+     "Teach saving with a box",
+     "Show how prices work"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Shopping Smart and Comparing Prices",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Compare prices and quality to make your money go further. You will buy in bulk wisely and avoid fake bargains.",
+  "m": [
+   [
+    "Compare before you buy",
+    [
+     "Compare prices in shops and online",
+     "Work out price per unit",
+     "Check quality and warranty"
+    ]
+   ],
+   [
+    "Buy wisely",
+    [
+     "When bulk buying saves money",
+     "Shop with a list",
+     "Buy in season"
+    ]
+   ],
+   [
+    "Avoid bad bargains",
+    [
+     "Fake discounts",
+     "Counterfeit products",
+     "Hidden delivery costs"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Paying Bills and Subscriptions Online",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Pay electricity, TV, data and school fees online safely. You will set reminders and cancel subscriptions you do not use.",
+  "m": [
+   [
+    "Pay bills online",
+    [
+     "Buy electricity tokens",
+     "Pay for TV subscriptions",
+     "Pay school fees online"
+    ]
+   ],
+   [
+    "Manage subscriptions",
+    [
+     "List all your subscriptions",
+     "Cancel what you do not use",
+     "Watch for free trial charges"
+    ]
+   ],
+   [
+    "Avoid late payments",
+    [
+     "Set payment reminders",
+     "Use automatic payments carefully",
+     "Keep payment receipts"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Inflation and Rising Prices",
+  "c": "Money and personal finance",
+  "l": "Beginner",
+  "d": "Understand why prices rise and how inflation affects your savings and budget. You will plan to protect your money from rising costs.",
+  "m": [
+   [
+    "Know what inflation is",
+    [
+     "Why prices go up",
+     "How inflation is measured",
+     "Inflation in Nigeria today"
+    ]
+   ],
+   [
+    "See how inflation affects you",
+    [
+     "Your salary buys less",
+     "Savings lose value",
+     "Loans and inflation"
+    ]
+   ],
+   [
+    "Plan for rising prices",
+    [
+     "Update your budget often",
+     "Buy key items early",
+     "Learn about savings that beat inflation"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Managing Debt and Getting Out of Debt",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "List your debts, choose a repayment plan and talk to lenders. You will stop debt from growing and plan to be debt free.",
+  "m": [
+   [
+    "Face your debts",
+    [
+     "List every debt",
+     "Find interest rates and due dates",
+     "Stop new borrowing"
+    ]
+   ],
+   [
+    "Make a repayment plan",
+    [
+     "Pay highest interest first",
+     "Pay smallest debt first",
+     "Set a monthly debt budget"
+    ]
+   ],
+   [
+    "Talk to lenders",
+    [
+     "Ask for new payment terms",
+     "Put agreements in writing",
+     "Get free debt advice"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Insurance Basics for Everyday Life",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Understand health, life, property and motor insurance in simple words. You will read a policy and know how to make a claim.",
+  "m": [
+   [
+    "Know how insurance works",
+    [
+     "Premium, cover and claim",
+     "Why people buy insurance",
+     "Compulsory insurance in Nigeria"
+    ]
+   ],
+   [
+    "Types of insurance",
+    [
+     "Health insurance and NHIA",
+     "Life and funeral cover",
+     "Motor and property insurance"
+    ]
+   ],
+   [
+    "Use insurance wisely",
+    [
+     "Compare policies",
+     "Read exclusions carefully",
+     "Make a claim in writing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Pensions in Nigeria",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Learn how the Contributory Pension Scheme works and how to check your RSA. You will track contributions and plan for retirement.",
+  "m": [
+   [
+    "Know the pension system",
+    [
+     "The Contributory Pension Scheme",
+     "Your Retirement Savings Account",
+     "Employer and employee contributions"
+    ]
+   ],
+   [
+    "Manage your pension",
+    [
+     "Choose or change your PFA",
+     "Check your RSA statement",
+     "Update your details"
+    ]
+   ],
+   [
+    "Plan for later life",
+    [
+     "Micro pension for self employed people",
+     "When you can access funds",
+     "Plan other retirement savings"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Personal Income Tax Basics in Nigeria",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Understand PAYE, tax deductions and filing for workers and self employed people. You will read your payslip and get a TIN.",
+  "m": [
+   [
+    "Know personal income tax",
+    [
+     "What PAYE is",
+     "Tax for self employed people",
+     "Reliefs and allowances"
+    ]
+   ],
+   [
+    "Get and use your TIN",
+    [
+     "Check if you have a TIN",
+     "Get a TIN online",
+     "Link TIN to your NIN"
+    ]
+   ],
+   [
+    "Read your payslip",
+    [
+     "Gross pay and net pay",
+     "Tax and pension deductions",
+     "Ask HR about errors"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Investing Basics Without the Hype",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Learn what investing means, how risk and return work and the main types of investments. This course teaches ideas and does not give advice.",
+  "m": [
+   [
+    "Know what investing is",
+    [
+     "Saving versus investing",
+     "Risk and return",
+     "Time and compound growth"
+    ]
+   ],
+   [
+    "Learn investment types",
+    [
+     "Treasury bills and bonds",
+     "Shares and mutual funds",
+     "Property and land"
+    ]
+   ],
+   [
+    "Stay safe as an investor",
+    [
+     "Check SEC registration",
+     "Spread risk",
+     "Get licensed advice"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Credit Scores and Credit Reports",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Learn how credit bureaus track your borrowing and how it affects future loans. You will check your report and correct errors.",
+  "m": [
+   [
+    "Know credit reports",
+    [
+     "What a credit bureau is",
+     "What your report shows",
+     "Who can see it"
+    ]
+   ],
+   [
+    "Check your report",
+    [
+     "Request a free report",
+     "Read the report sections",
+     "Dispute wrong entries"
+    ]
+   ],
+   [
+    "Build good credit",
+    [
+     "Repay on time",
+     "Borrow only what you need",
+     "Avoid many loan applications"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Planning Money With Irregular Income",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Budget and save when your income changes from month to month. You will plan for slow months and smooth out your spending.",
+  "m": [
+   [
+    "Understand irregular income",
+    [
+     "Freelance and trading income",
+     "Good months and slow months",
+     "Find your average income"
+    ]
+   ],
+   [
+    "Budget with changing income",
+    [
+     "Budget on your lowest month",
+     "Use a holding account",
+     "Pay yourself a set amount"
+    ]
+   ],
+   [
+    "Protect against slow months",
+    [
+     "Build a bigger buffer",
+     "Save more in good months",
+     "Plan for taxes"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Saving for Rent and School Fees",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Plan and save for large yearly costs such as rent, school fees and festive spending. You will avoid last minute loans.",
+  "m": [
+   [
+    "Plan big costs",
+    [
+     "List yearly big costs",
+     "Work out monthly amounts",
+     "Set up separate savings pots"
+    ]
+   ],
+   [
+    "Save steadily",
+    [
+     "Use fixed savings plans",
+     "Join a trusted contribution group",
+     "Automate transfers on payday"
+    ]
+   ],
+   [
+    "Handle shortfalls",
+    [
+     "Negotiate payment plans",
+     "Avoid high cost loans",
+     "Adjust other spending"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Protecting Your Money From Cyber Fraud",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Protect your bank accounts, cards and wallets from online fraud and SIM swaps. You will secure devices and act fast when attacked.",
+  "m": [
+   [
+    "Know cyber fraud methods",
+    [
+     "SIM swap fraud",
+     "Phishing links and fake apps",
+     "Card skimming"
+    ]
+   ],
+   [
+    "Secure your accounts",
+    [
+     "Strong PINs and passwords",
+     "Transaction limits and alerts",
+     "Secure your phone and SIM"
+    ]
+   ],
+   [
+    "Respond to fraud quickly",
+    [
+     "Block cards and accounts",
+     "Report to the bank and NIBSS",
+     "Follow up in writing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Foreign Exchange and Remittances",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Understand exchange rates and how to send or receive money from abroad safely. You will compare fees and avoid illegal dealers.",
+  "m": [
+   [
+    "Know exchange rates",
+    [
+     "What an exchange rate is",
+     "Official and parallel rates",
+     "Why the naira rate changes"
+    ]
+   ],
+   [
+    "Receive money from abroad",
+    [
+     "Remittance services",
+     "Domiciliary accounts",
+     "Compare fees and rates"
+    ]
+   ],
+   [
+    "Stay safe with foreign money",
+    [
+     "Use licensed operators",
+     "Avoid fake exchange deals",
+     "Keep records of transfers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Financial Support and Benefits for Disabled People",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Find grants, discounts and support schemes for persons with disabilities in Nigeria. You will apply and keep records of support.",
+  "m": [
+   [
+    "Know your rights",
+    [
+     "The Disability Act and money",
+     "Support from NCPWD",
+     "State disability offices"
+    ]
+   ],
+   [
+    "Find support schemes",
+    [
+     "Grants and skills programmes",
+     "Scholarships and bursaries",
+     "NGO and church support"
+    ]
+   ],
+   [
+    "Apply for support",
+    [
+     "Prepare documents",
+     "Write clear applications",
+     "Avoid fake grant offers"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Buying a Phone, Laptop or Car Wisely",
+  "c": "Money and personal finance",
+  "l": "Intermediate",
+  "d": "Plan big purchases like phones, laptops and cars. You will compare cash and credit options and check quality before you pay.",
+  "m": [
+   [
+    "Plan the purchase",
+    [
+     "Decide your real needs",
+     "Set a total budget",
+     "Save before you buy"
+    ]
+   ],
+   [
+    "Compare payment options",
+    [
+     "Cash versus instalments",
+     "Buy now pay later costs",
+     "Trade in old items"
+    ]
+   ],
+   [
+    "Check before you pay",
+    [
+     "Inspect new and used items",
+     "Get receipts and warranty",
+     "Avoid stolen goods"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Treasury Bills and Bonds",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Learn how government Treasury bills and bonds work in Nigeria and how returns are paid. This course explains the ideas and does not give advice.",
+  "m": [
+   [
+    "Learn government securities",
+    [
+     "What Treasury bills are",
+     "What FGN bonds are",
+     "Savings bonds for small investors"
+    ]
+   ],
+   [
+    "Understand returns",
+    [
+     "Discount and interest rates",
+     "Maturity and coupon payments",
+     "Risks and inflation"
+    ]
+   ],
+   [
+    "Buy through the right channels",
+    [
+     "Banks and licensed brokers",
+     "Minimum amounts",
+     "Read offer documents"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding Shares and Mutual Funds",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Understand how the stock market and mutual funds work, their risks and costs. You will read a fund fact sheet without taking advice.",
+  "m": [
+   [
+    "Know the stock market",
+    [
+     "What a share is",
+     "The Nigerian Exchange",
+     "Dividends and prices"
+    ]
+   ],
+   [
+    "Know mutual funds",
+    [
+     "How mutual funds work",
+     "Money market and equity funds",
+     "Fees and charges"
+    ]
+   ],
+   [
+    "Read and compare funds",
+    [
+     "Read a fund fact sheet",
+     "Check SEC registration",
+     "Understand past returns"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Planning for Retirement Beyond Pension",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Plan long term for life after work using pensions, savings and other income. You will estimate needs and plan to reduce risks.",
+  "m": [
+   [
+    "Estimate your needs",
+    [
+     "Future living costs",
+     "Health costs in later life",
+     "Years of retirement"
+    ]
+   ],
+   [
+    "Build retirement income",
+    [
+     "Pension and voluntary contributions",
+     "Property and rent income",
+     "Savings and investments"
+    ]
+   ],
+   [
+    "Reduce later life risks",
+    [
+     "Insurance for older age",
+     "Write a will",
+     "Plan who manages your money"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing a Will and Planning Your Estate",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Understand wills, inheritance and naming beneficiaries in Nigeria. You will list your assets and know when to use a lawyer.",
+  "m": [
+   [
+    "Know why a will matters",
+    [
+     "What happens without a will",
+     "Customary and statutory rules",
+     "Protect your family"
+    ]
+   ],
+   [
+    "Prepare your will",
+    [
+     "List your assets",
+     "Choose beneficiaries and executors",
+     "Use a lawyer or probate registry"
+    ]
+   ],
+   [
+    "Keep records up to date",
+    [
+     "Name next of kin on accounts",
+     "Store documents safely",
+     "Review your will often"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Managing Household Finances as a Couple",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Plan shared money as a couple with joint goals and clear roles. You will build a shared budget and handle money differences.",
+  "m": [
+   [
+    "Share money facts",
+    [
+     "Share incomes and debts",
+     "Talk about money values",
+     "Agree on shared goals"
+    ]
+   ],
+   [
+    "Build a joint system",
+    [
+     "Joint and separate accounts",
+     "Split bills fairly",
+     "Plan big purchases together"
+    ]
+   ],
+   [
+    "Handle money conflicts",
+    [
+     "Use calm written notes",
+     "Agree on spending limits",
+     "Get counselling when needed"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Evaluating Financial Products Carefully",
+  "c": "Money and personal finance",
+  "l": "Advanced",
+  "d": "Compare savings, loan, insurance and investment products by cost, risk and terms. You will read fine print and ask the right questions.",
+  "m": [
+   [
+    "Know what to compare",
+    [
+     "Fees and charges",
+     "Interest rates and returns",
+     "Terms and conditions"
+    ]
+   ],
+   [
+    "Read the fine print",
+    [
+     "Hidden fees",
+     "Lock in periods",
+     "Early exit penalties"
+    ]
+   ],
+   [
+    "Ask good questions",
+    [
+     "Is the provider licensed",
+     "What can go wrong",
+     "How do I complain"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Your Money Rights as a Customer",
+  "c": "Money and personal finance",
+  "l": "All levels",
+  "d": "Know your rights with banks, fintechs and insurers. You will make complaints in writing and use the CBN and FCCPC channels.",
+  "m": [
+   [
+    "Know your rights",
+    [
+     "Clear information about fees",
+     "Fair treatment and access",
+     "Privacy of your data"
+    ]
+   ],
+   [
+    "Make a complaint",
+    [
+     "Complain to the provider first",
+     "Write a clear complaint",
+     "Keep your reference number"
+    ]
+   ],
+   [
+    "Escalate your complaint",
+    [
+     "CBN consumer protection",
+     "FCCPC complaints",
+     "Accessible banking services"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Money Habits for a Better Future",
+  "c": "Money and personal finance",
+  "l": "All levels",
+  "d": "Build daily habits that help you control money and reduce stress. You will review your spending weekly and plan ahead.",
+  "m": [
+   [
+    "Daily money habits",
+    [
+     "Track spending each day",
+     "Check your balance",
+     "Carry a set amount of cash"
+    ]
+   ],
+   [
+    "Weekly and monthly habits",
+    [
+     "Weekly spending review",
+     "Monthly budget check",
+     "Pay bills on time"
+    ]
+   ],
+   [
+    "Long term habits",
+    [
+     "Keep learning about money",
+     "Review goals each year",
+     "Share good habits with others"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Money Skills for Young Adults",
+  "c": "Money and personal finance",
+  "l": "All levels",
+  "d": "Learn basic money skills for school leavers, students and first earners. You will budget, save and avoid common money mistakes.",
+  "m": [
+   [
+    "Handle your first money",
+    [
+     "Open your first account",
+     "Budget allowance and first pay",
+     "Avoid peer pressure spending"
+    ]
+   ],
+   [
+    "Save and plan early",
+    [
+     "Save a little from every payment",
+     "Plan for school costs",
+     "Start an emergency fund"
+    ]
+   ],
+   [
+    "Avoid common mistakes",
+    [
+     "Gambling and betting apps",
+     "Get rich quick schemes",
+     "Borrowing from loan apps"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Accessible Banking for Deaf Customers",
+  "c": "Money and personal finance",
+  "l": "All levels",
+  "d": "Get the banking services you need as a Deaf customer. You will ask for accessible support, use text channels and resolve problems.",
+  "m": [
+   [
+    "Know your access options",
+    [
+     "Chat and email support",
+     "Video relay and sign language support",
+     "Accessible ATMs and apps"
+    ]
+   ],
+   [
+    "Visit a bank with confidence",
+    [
+     "Prepare written notes",
+     "Ask for an interpreter",
+     "Request written confirmations"
+    ]
+   ],
+   [
+    "Solve access problems",
+    [
+     "Complain about access barriers",
+     "Use disability rights law",
+     "Share good bank reviews"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing Your First CV",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Write a clear one or two page CV with your skills, education and experience. You will use a simple layout that employers can read fast.",
+  "m": [
+   [
+    "Gather your information",
+    [
+     "List your education",
+     "List jobs, volunteering and projects",
+     "List your skills"
+    ]
+   ],
+   [
+    "Write each CV section",
+    [
+     "Write a short profile",
+     "Describe experience with action words",
+     "Add skills and certificates"
+    ]
+   ],
+   [
+    "Format and check your CV",
+    [
+     "Use a clean simple layout",
+     "Check spelling and dates",
+     "Save as PDF with a clear name"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing a Cover Letter That Gets Read",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Write a short cover letter that matches your skills to the job. You will use a clear structure and change it for each job.",
+  "m": [
+   [
+    "Plan your cover letter",
+    [
+     "Read the job advert carefully",
+     "Pick your top three matches",
+     "Find the hiring manager's name"
+    ]
+   ],
+   [
+    "Write the letter",
+    [
+     "Write a strong first line",
+     "Show examples of your skills",
+     "End with a clear request"
+    ]
+   ],
+   [
+    "Check and send",
+    [
+     "Keep it to one page",
+     "Check tone and spelling",
+     "Attach it with your CV"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Finding Job Openings in Nigeria and Online",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Find real job openings on job boards, social media and company websites. You will search smart and spot fake job adverts.",
+  "m": [
+   [
+    "Know where jobs are posted",
+    [
+     "Jobberman and MyJobMag",
+     "LinkedIn and company websites",
+     "Disability inclusive job boards"
+    ]
+   ],
+   [
+    "Search effectively",
+    [
+     "Use key words and filters",
+     "Set job alerts",
+     "Track applications in a table"
+    ]
+   ],
+   [
+    "Avoid fake jobs",
+    [
+     "Never pay to get a job",
+     "Check the company is real",
+     "Report fake job adverts"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Preparing for Job Interviews With an Interpreter",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Prepare for interviews when you use a sign language interpreter. You will request an interpreter, brief them and speak directly to the panel.",
+  "m": [
+   [
+    "Request access early",
+    [
+     "Ask for an interpreter politely",
+     "Suggest interpreter options",
+     "Confirm the plan in writing"
+    ]
+   ],
+   [
+    "Brief your interpreter",
+    [
+     "Share the job description",
+     "Agree on key signs",
+     "Plan seating and lighting"
+    ]
+   ],
+   [
+    "During the interview",
+    [
+     "Look at the interviewer",
+     "Take time to answer",
+     "Ask for repeats when needed"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Answering Common Interview Questions",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Prepare strong answers to common questions like tell me about yourself and your weaknesses. You will use the STAR method.",
+  "m": [
+   [
+    "Know common questions",
+    [
+     "Tell me about yourself",
+     "Why do you want this job",
+     "Strengths and weaknesses"
+    ]
+   ],
+   [
+    "Use the STAR method",
+    [
+     "Situation and task",
+     "Action you took",
+     "Result you achieved"
+    ]
+   ],
+   [
+    "Practise your answers",
+    [
+     "Write short answer notes",
+     "Practise with a friend",
+     "Record and review yourself"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Choosing When to Disclose Your Deafness",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Decide if, when and how to tell an employer you are Deaf. You will know your choices and prepare simple words for each stage.",
+  "m": [
+   [
+    "Know your choices",
+    [
+     "Disclose on the application",
+     "Disclose before the interview",
+     "Disclose after a job offer"
+    ]
+   ],
+   [
+    "Weigh the options",
+    [
+     "Benefits of disclosing early",
+     "Reasons some people wait",
+     "Your rights either way"
+    ]
+   ],
+   [
+    "Prepare your words",
+    [
+     "Write a short disclosure line",
+     "Explain the support you need",
+     "Answer questions with confidence"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Knowing Your Workplace Rights",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Learn basic workplace rights for disabled workers in Nigeria and beyond. You will know what reasonable support looks like and where to get help.",
+  "m": [
+   [
+    "Know the law",
+    [
+     "The Disability Act 2018",
+     "Employment quotas and fair hiring",
+     "Your rights at work"
+    ]
+   ],
+   [
+    "Ask for reasonable support",
+    [
+     "Interpreters and captions",
+     "Visual alarms and alerts",
+     "Flexible communication tools"
+    ]
+   ],
+   [
+    "Get help when rights are denied",
+    [
+     "Keep written records",
+     "Talk to HR in writing",
+     "Contact NCPWD or a lawyer"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Finding Your Strengths and Career Interests",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Discover your skills, interests and values to choose a career path. You will match your strengths to real jobs.",
+  "m": [
+   [
+    "Know yourself",
+    [
+     "List things you do well",
+     "List what you enjoy",
+     "Know your values"
+    ]
+   ],
+   [
+    "Explore careers",
+    [
+     "Research jobs that match",
+     "Talk to people in those jobs",
+     "Check training needs"
+    ]
+   ],
+   [
+    "Choose a direction",
+    [
+     "Pick two career options",
+     "Set a first step",
+     "Make a simple career plan"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing a Professional Email",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Write clear and polite emails at work and during a job search. You will use good subject lines, greetings and short paragraphs.",
+  "m": [
+   [
+    "Structure an email",
+    [
+     "Write a clear subject line",
+     "Choose the right greeting",
+     "Close with your name and title"
+    ]
+   ],
+   [
+    "Write for work tasks",
+    [
+     "Write a leave request email",
+     "Follow up after an interview",
+     "Ask a colleague for help"
+    ]
+   ],
+   [
+    "Avoid email mistakes",
+    [
+     "Check the recipient list",
+     "Attach the right files",
+     "Keep a professional tone"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making a Strong LinkedIn Profile",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Build a LinkedIn profile that shows your skills to employers. You will add a good photo, headline and experience and connect with people.",
+  "m": [
+   [
+    "Set up your profile",
+    [
+     "Add a clear profile photo",
+     "Write a strong headline",
+     "Write your about section"
+    ]
+   ],
+   [
+    "Show your experience",
+    [
+     "Add jobs and projects",
+     "Add skills and endorsements",
+     "Add certificates"
+    ]
+   ],
+   [
+    "Use LinkedIn to network",
+    [
+     "Connect with the right people",
+     "Post about your work",
+     "Follow companies you like"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Getting an Internship or Industrial Training",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Find and apply for internships, SIWES and graduate programmes. You will write strong applications and learn in the role.",
+  "m": [
+   [
+    "Find internships",
+    [
+     "SIWES and school placements",
+     "Company internship programmes",
+     "NGO and volunteer roles"
+    ]
+   ],
+   [
+    "Apply for internships",
+    [
+     "Write a student CV",
+     "Write a short application letter",
+     "Ask teachers for references"
+    ]
+   ],
+   [
+    "Make the most of it",
+    [
+     "Set learning goals",
+     "Ask questions often",
+     "Get a reference letter at the end"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Dressing and Presenting Yourself for Work",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Choose clothes and grooming that fit your workplace. You will prepare for interviews and first days with confidence.",
+  "m": [
+   [
+    "Know workplace dress codes",
+    [
+     "Formal and business casual",
+     "Uniforms and safety clothes",
+     "Dress for video calls"
+    ]
+   ],
+   [
+    "Prepare for interviews",
+    [
+     "Plan your outfit early",
+     "Keep clothes neat and clean",
+     "Keep hands visible for signing"
+    ]
+   ],
+   [
+    "Present yourself well",
+    [
+     "Good grooming habits",
+     "Body language and eye contact",
+     "Arrive early"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Using Job Search Apps and Websites",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Use job apps to create profiles, upload CVs and apply for jobs. You will set alerts and manage many applications at once.",
+  "m": [
+   [
+    "Create strong profiles",
+    [
+     "Sign up on key job sites",
+     "Upload your CV",
+     "Fill all profile fields"
+    ]
+   ],
+   [
+    "Apply through apps",
+    [
+     "Use easy apply wisely",
+     "Answer screening questions",
+     "Save jobs to apply later"
+    ]
+   ],
+   [
+    "Manage your applications",
+    [
+     "Track each application",
+     "Follow up in writing",
+     "Learn from rejections"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Following Up After an Interview",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Send thank you messages and follow up on interview results. You will handle offers and rejections in a professional way.",
+  "m": [
+   [
+    "Send a thank you note",
+    [
+     "Write within one day",
+     "Thank the interviewer by name",
+     "Repeat your interest"
+    ]
+   ],
+   [
+    "Follow up on results",
+    [
+     "Wait the agreed time",
+     "Send a polite follow up",
+     "Ask for feedback"
+    ]
+   ],
+   [
+    "Handle the outcome",
+    [
+     "Accept an offer in writing",
+     "Decline politely",
+     "Keep in touch after rejection"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Communication Tools for Deaf Workers",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Use text, apps and interpreters to communicate well at work. You will pick tools for meetings, calls and daily chats with hearing colleagues.",
+  "m": [
+   [
+    "Daily work communication",
+    [
+     "Chat apps like Slack and Teams",
+     "Notes and speech to text apps",
+     "Simple signs for colleagues"
+    ]
+   ],
+   [
+    "Meetings and calls",
+    [
+     "Live captions in meetings",
+     "Booking interpreters",
+     "Video relay services"
+    ]
+   ],
+   [
+    "Teach your team",
+    [
+     "Share communication tips",
+     "Teach basic signs",
+     "Agree on team habits"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Getting References and Recommendations",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Choose good referees and ask them for references. You will prepare them to speak about your skills and thank them afterwards.",
+  "m": [
+   [
+    "Choose good referees",
+    [
+     "Teachers, managers and mentors",
+     "People who know your work",
+     "Avoid family members"
+    ]
+   ],
+   [
+    "Ask for a reference",
+    [
+     "Ask politely in writing",
+     "Share your CV and the job",
+     "Confirm their contact details"
+    ]
+   ],
+   [
+    "Keep good relationships",
+    [
+     "Tell referees about calls",
+     "Thank them after",
+     "Update them on your progress"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Volunteering to Build Work Experience",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Use volunteering to gain skills and experience for your CV. You will find good roles and describe them well to employers.",
+  "m": [
+   [
+    "Find volunteer roles",
+    [
+     "Deaf associations and NGOs",
+     "Churches, mosques and community groups",
+     "Online volunteering"
+    ]
+   ],
+   [
+    "Learn on the job",
+    [
+     "Set skill goals",
+     "Take on real tasks",
+     "Ask for feedback"
+    ]
+   ],
+   [
+    "Show it on your CV",
+    [
+     "Describe volunteer work clearly",
+     "Show results with numbers",
+     "Get a reference"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Time Management at Work",
+  "c": "Career and job readiness",
+  "l": "Beginner",
+  "d": "Plan your work day, meet deadlines and handle many tasks. You will use to do lists, calendars and simple priority rules.",
+  "m": [
+   [
+    "Plan your day",
+    [
+     "Write a daily to do list",
+     "Put tasks in order",
+     "Block time in a calendar"
+    ]
+   ],
+   [
+    "Meet deadlines",
+    [
+     "Break big tasks into steps",
+     "Start early",
+     "Tell your manager about delays"
+    ]
+   ],
+   [
+    "Avoid time wasters",
+    [
+     "Limit phone distractions",
+     "Group similar tasks",
+     "Say no politely"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Your First 90 Days in a New Job",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Make a strong start in a new job in your first three months. You will learn the team, set goals and ask for the support you need.",
+  "m": [
+   [
+    "Your first week",
+    [
+     "Meet your team",
+     "Learn the tools and rules",
+     "Set up communication support"
+    ]
+   ],
+   [
+    "Your first month",
+    [
+     "Agree goals with your manager",
+     "Learn how work gets done",
+     "Ask for early feedback"
+    ]
+   ],
+   [
+    "Months two and three",
+    [
+     "Deliver early results",
+     "Build relationships",
+     "Review your progress"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Requesting Reasonable Adjustments at Work",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Ask your employer for interpreters, captions and other support at work. You will write a clear request and follow up if it is delayed.",
+  "m": [
+   [
+    "Know what to ask for",
+    [
+     "Interpreters for meetings",
+     "Captioning and transcripts",
+     "Visual alarms and devices"
+    ]
+   ],
+   [
+    "Write your request",
+    [
+     "Explain the need clearly",
+     "Suggest solutions and costs",
+     "Send it to HR in writing"
+    ]
+   ],
+   [
+    "Follow up and review",
+    [
+     "Agree a timeline",
+     "Test the support",
+     "Escalate if ignored"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Working Remotely and in Hybrid Teams",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Work well from home or in hybrid teams. You will use online tools, set up a good workspace and stay visible to your team.",
+  "m": [
+   [
+    "Set up for remote work",
+    [
+     "Create a quiet workspace",
+     "Get reliable internet and power",
+     "Use a good camera for signing"
+    ]
+   ],
+   [
+    "Use remote work tools",
+    [
+     "Zoom, Meet and Teams",
+     "Shared documents",
+     "Task tools like Trello"
+    ]
+   ],
+   [
+    "Stay connected",
+    [
+     "Share progress updates",
+     "Join team chats",
+     "Plan regular check ins"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Finding Remote Jobs Online",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Find and apply for remote jobs with global companies. You will spot real opportunities, work across time zones and get paid safely.",
+  "m": [
+   [
+    "Find remote jobs",
+    [
+     "Remote job boards",
+     "Freelance platforms",
+     "Companies that hire in Africa"
+    ]
+   ],
+   [
+    "Apply for remote roles",
+    [
+     "Tailor your CV for remote work",
+     "Show online work skills",
+     "Do video interviews"
+    ]
+   ],
+   [
+    "Get paid and stay safe",
+    [
+     "Payment platforms for Nigeria",
+     "Contracts and time zones",
+     "Avoid remote job scams"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building Your Professional Network",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Build relationships that help you find work and grow. You will network online and at events with interpreters or written tools.",
+  "m": [
+   [
+    "Understand networking",
+    [
+     "Why networks matter",
+     "Who to connect with",
+     "Give before you ask"
+    ]
+   ],
+   [
+    "Network online",
+    [
+     "Use LinkedIn well",
+     "Join professional groups",
+     "Send good connection messages"
+    ]
+   ],
+   [
+    "Network in person",
+    [
+     "Attend events with access",
+     "Introduce yourself clearly",
+     "Follow up after events"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Handling Workplace Conflict Calmly",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Solve disagreements with colleagues and managers calmly. You will use written communication and fair steps to fix problems.",
+  "m": [
+   [
+    "Understand conflict",
+    [
+     "Common causes at work",
+     "Communication gaps with hearing colleagues",
+     "Stay calm under stress"
+    ]
+   ],
+   [
+    "Resolve conflict",
+    [
+     "Talk privately first",
+     "Use I statements",
+     "Agree next steps in writing"
+    ]
+   ],
+   [
+    "Get extra help",
+    [
+     "Talk to your manager",
+     "Use HR procedures",
+     "Ask for mediation"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Negotiating Salary and Job Offers",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Research salaries and negotiate a fair job offer. You will compare benefits and respond to an offer in writing.",
+  "m": [
+   [
+    "Research your worth",
+    [
+     "Find salary ranges",
+     "Know your skills value",
+     "Set your target and minimum"
+    ]
+   ],
+   [
+    "Negotiate the offer",
+    [
+     "Respond to the offer in writing",
+     "Ask for more politely",
+     "Negotiate benefits and access support"
+    ]
+   ],
+   [
+    "Decide on the offer",
+    [
+     "Compare offers side by side",
+     "Read the contract",
+     "Accept in writing"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Giving and Receiving Feedback at Work",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Give helpful feedback and take feedback without stress. You will use feedback to grow and to improve your team.",
+  "m": [
+   [
+    "Receive feedback well",
+    [
+     "Listen or read without arguing",
+     "Ask clear questions",
+     "Make an action plan"
+    ]
+   ],
+   [
+    "Give helpful feedback",
+    [
+     "Be specific and kind",
+     "Focus on actions",
+     "Choose the right moment"
+    ]
+   ],
+   [
+    "Use performance reviews",
+    [
+     "Prepare for your review",
+     "Show your results",
+     "Set new goals"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Presenting Yourself in Video Interviews",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Prepare for interviews on Zoom, Teams or Google Meet. You will set up captions or an interpreter, camera and lighting.",
+  "m": [
+   [
+    "Set up your tech",
+    [
+     "Test your camera and internet",
+     "Turn on live captions",
+     "Add the interpreter to the call"
+    ]
+   ],
+   [
+    "Look professional on camera",
+    [
+     "Light your face well",
+     "Use a plain background",
+     "Frame your signing space"
+    ]
+   ],
+   [
+    "Handle problems",
+    [
+     "What to do if the call drops",
+     "Ask for chat messages",
+     "Plan a backup device"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Growing Into a Team Leader Role",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Prepare for your first team leader role. You will lead meetings, assign work and support a mixed Deaf and hearing team.",
+  "m": [
+   [
+    "Prepare to lead",
+    [
+     "Know what leaders do",
+     "Show you are ready",
+     "Ask for leadership tasks"
+    ]
+   ],
+   [
+    "Lead your team",
+    [
+     "Run accessible meetings",
+     "Assign tasks clearly",
+     "Support each team member"
+    ]
+   ],
+   [
+    "Grow as a leader",
+    [
+     "Get a mentor",
+     "Learn from mistakes",
+     "Build team trust"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Changing Careers With Confidence",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Plan a move into a new field using your transferable skills. You will build new skills, tell your story and find entry roles.",
+  "m": [
+   [
+    "Plan the change",
+    [
+     "Pick your target field",
+     "List transferable skills",
+     "Find skill gaps"
+    ]
+   ],
+   [
+    "Build new skills",
+    [
+     "Short courses and certificates",
+     "Side projects",
+     "Volunteer in the new field"
+    ]
+   ],
+   [
+    "Make the move",
+    [
+     "Rewrite your CV for the new field",
+     "Tell your career change story",
+     "Apply for entry roles"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Advancing Your Career and Getting Promoted",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Plan your growth at work and ask for a promotion. You will show your results, build support and talk to your manager.",
+  "m": [
+   [
+    "Plan your growth",
+    [
+     "Know promotion paths",
+     "Set a growth plan",
+     "Find a sponsor"
+    ]
+   ],
+   [
+    "Show your value",
+    [
+     "Track your results",
+     "Share your wins",
+     "Take on stretch tasks"
+    ]
+   ],
+   [
+    "Ask for promotion",
+    [
+     "Prepare your case in writing",
+     "Meet your manager",
+     "Handle a no"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Handling Discrimination at Work",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Recognise discrimination against Deaf workers and respond safely. You will document problems, use company policies and seek legal help.",
+  "m": [
+   [
+    "Recognise discrimination",
+    [
+     "Direct and indirect discrimination",
+     "Denied access and support",
+     "Harassment and exclusion"
+    ]
+   ],
+   [
+    "Document and report",
+    [
+     "Keep dated records",
+     "Use company complaint procedures",
+     "Get witness statements"
+    ]
+   ],
+   [
+    "Seek outside help",
+    [
+     "Contact NCPWD",
+     "Talk to a disability rights lawyer",
+     "Get support from Deaf associations"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Building a Personal Brand for Your Career",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Show your skills and values online and offline to attract opportunities. You will create content and speak about your expertise.",
+  "m": [
+   [
+    "Define your brand",
+    [
+     "Know your expertise",
+     "Write your brand statement",
+     "Choose your platforms"
+    ]
+   ],
+   [
+    "Share your expertise",
+    [
+     "Post useful content",
+     "Write short articles",
+     "Speak at events with interpreters"
+    ]
+   ],
+   [
+    "Protect your reputation",
+    [
+     "Keep profiles consistent",
+     "Handle online criticism",
+     "Review your online presence"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Mentoring Other Deaf Professionals",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Guide younger Deaf workers and students as a mentor. You will set goals with mentees, share advice and help them find opportunities.",
+  "m": [
+   [
+    "Prepare to mentor",
+    [
+     "What a mentor does",
+     "Set clear boundaries",
+     "Find mentees"
+    ]
+   ],
+   [
+    "Run mentoring sessions",
+    [
+     "Set goals together",
+     "Ask good questions",
+     "Share useful resources"
+    ]
+   ],
+   [
+    "Help mentees grow",
+    [
+     "Open doors to your network",
+     "Review their CVs",
+     "Celebrate progress"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Applying for Scholarships and Graduate Programmes",
+  "c": "Career and job readiness",
+  "l": "Advanced",
+  "d": "Find and apply for scholarships, fellowships and graduate trainee programmes. You will write strong essays and prepare for tests.",
+  "m": [
+   [
+    "Find opportunities",
+    [
+     "Local and international scholarships",
+     "Graduate trainee programmes",
+     "Fellowships for disabled people"
+    ]
+   ],
+   [
+    "Write strong applications",
+    [
+     "Write a personal statement",
+     "Get strong recommendation letters",
+     "Meet deadlines"
+    ]
+   ],
+   [
+    "Prepare for selection",
+    [
+     "Aptitude tests with access",
+     "Assessment centres",
+     "Interviews with interpreters"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Career Words Explained With Sign Vocabulary",
+  "c": "Career and job readiness",
+  "l": "All levels",
+  "d": "Learn common job and workplace words with clear examples. You will understand words like CV, interview, contract, probation and appraisal.",
+  "m": [
+   [
+    "Words for job search",
+    [
+     "CV, cover letter and reference",
+     "Vacancy and application",
+     "Shortlist and interview"
+    ]
+   ],
+   [
+    "Words for starting work",
+    [
+     "Offer letter and contract",
+     "Probation and onboarding",
+     "Salary and benefits"
+    ]
+   ],
+   [
+    "Words for work life",
+    [
+     "Appraisal and promotion",
+     "Leave and resignation",
+     "Colleague and supervisor"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Understanding an Employment Contract",
+  "c": "Career and job readiness",
+  "l": "All levels",
+  "d": "Read an employment contract and understand pay, hours, leave and ending terms. You will know what to ask before you sign.",
+  "m": [
+   [
+    "Read the key parts",
+    [
+     "Job title and duties",
+     "Pay and benefits",
+     "Working hours"
+    ]
+   ],
+   [
+    "Check leave and rules",
+    [
+     "Annual and sick leave",
+     "Probation period",
+     "Company policies"
+    ]
+   ],
+   [
+    "Before you sign",
+    [
+     "Ask about unclear terms",
+     "Request changes in writing",
+     "Keep a signed copy"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Working Safely and Staying Healthy at Work",
+  "c": "Career and job readiness",
+  "l": "All levels",
+  "d": "Know safety rules and healthy habits at work. You will plan visual alerts for emergencies and look after your wellbeing.",
+  "m": [
+   [
+    "Stay safe at work",
+    [
+     "Know emergency exits",
+     "Ask for visual fire alarms",
+     "Buddy system for emergencies"
+    ]
+   ],
+   [
+    "Look after your health",
+    [
+     "Take regular breaks",
+     "Set up a good desk",
+     "Manage work stress"
+    ]
+   ],
+   [
+    "Know your safety rights",
+    [
+     "Report unsafe conditions",
+     "Workplace injury steps",
+     "Keep safety records"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Planning Your Career for the Next Five Years",
+  "c": "Career and job readiness",
+  "l": "All levels",
+  "d": "Set a five year career plan with clear goals and steps. You will review your progress and update your plan each year.",
+  "m": [
+   [
+    "See where you are now",
+    [
+     "Review your skills",
+     "Review your work history",
+     "Know what you want to change"
+    ]
+   ],
+   [
+    "Set five year goals",
+    [
+     "Choose your target role",
+     "Set yearly milestones",
+     "Plan learning and savings"
+    ]
+   ],
+   [
+    "Keep the plan alive",
+    [
+     "Review every six months",
+     "Adjust to new chances",
+     "Share your plan with a mentor"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Writing Workplace Reports and Meeting Notes",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Write short reports, updates and meeting notes that managers trust. You will use clear headings, facts and action points.",
+  "m": [
+   [
+    "Plan a work report",
+    [
+     "Know who will read it",
+     "Collect facts and numbers",
+     "Choose a simple structure"
+    ]
+   ],
+   [
+    "Write the report",
+    [
+     "Put the main point first",
+     "Use headings and bullet lists",
+     "Add a short summary"
+    ]
+   ],
+   [
+    "Write meeting notes",
+    [
+     "Record decisions and actions",
+     "Name who does what",
+     "Share notes the same day"
+    ]
+   ]
+  ]
+ },
+ {
+  "t": "Making the Most of Your NYSC Year",
+  "c": "Career and job readiness",
+  "l": "Intermediate",
+  "d": "Use the NYSC service year to build skills, contacts and work experience. You will plan your year and prepare for work after service.",
+  "m": [
+   [
+    "Prepare for service",
+    [
+     "Registration and documents",
+     "Disability considerations at camp",
+     "Plan communication support"
+    ]
+   ],
+   [
+    "Grow during your service",
+    [
+     "Choose a useful place of primary assignment",
+     "Join SAED skills training",
+     "Build contacts at work"
+    ]
+   ],
+   [
+    "Plan life after service",
+    [
+     "Ask about retention",
+     "Update your CV",
+     "Start applying before passing out"
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Browse the course marketplace and open a course",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "GET /api/courses catalogue search with 1,000 library courses",
+      "GET /api/courses/:id course detail",
+      "GET /api/courses/:id/reviews public reviews list",
+      "course path with pre, module and final evaluation steps"
+    ],
+    "description": "Verifies the public catalogue search finds a starter course and the course page shows its module outline, final evaluation and review section.",
+    "steps": [
+      "Click Courses in the main navigation",
+      "Type \"Digital Skills for Work\" in the Search field",
+      "Click the course card titled \"Digital Skills for Work\""
+    ],
+    "expected": "The course page shows the heading \"Digital Skills for Work\", a module named \"Your phone as a work tool\", a \"Final evaluation\" step, a \"What learners say\" section and an enroll button."
+  },
+  {
+    "name": "Open the interpreter marketplace on a phone",
+    "viewport": "mobile",
+    "covers": [
+      "GET /api/interpreters without sample listings",
+      "empty state that invites interpreters to list",
+      "mobile tab bar navigation"
+    ],
+    "description": "Verifies the interpreter marketplace opens from the mobile tab bar and shows real listings or an invitation for interpreters to list their services.",
+    "steps": [
+      "Tap Hire in the bottom tab bar"
+    ],
+    "expected": "The heading \"Book a sign language interpreter\" is visible, no listing name starts with \"Demo listing\", and either interpreter cards or the message \"Interpreters are joining now\" with a \"List your services\" button is shown."
+  },
+  {
+    "name": "Look up a sign in the dictionary",
+    "viewport": "desktop",
+    "covers": [
+      "sign dictionary search across 2,000 words",
+      "sign detail with video sources and fingerspelling"
+    ],
+    "description": "Verifies a visitor can search the sign dictionary and open a word with its fingerspelling guide.",
+    "steps": [
+      "Click Signs in the main navigation",
+      "Type \"book\" in the Search words field",
+      "Click the word \"book\" in the list"
+    ],
+    "expected": "The word BOOK appears as a heading and a \"Fingerspell it\" panel is visible."
+  },
+  {
+    "name": "Learner signs up, enrolls and takes the pre course evaluation",
+    "viewport": "desktop",
+    "covers": [
+      "sign in and account setup with the learner role",
+      "POST /api/me/profile",
+      "POST /api/courses/:id/enroll",
+      "GET /api/enrollments/:id course player",
+      "POST /api/enrollments/:id/eval/pre grading and XP reward"
+    ],
+    "description": "Verifies a new learner can create an account, enroll in a starter course and submit the pre course evaluation to unlock the first lesson.",
+    "steps": [
+      "Click Sign in and complete sign in",
+      "Open Courses, type \"Digital Skills for Work\" in the Search field and click the course card \"Digital Skills for Work\"",
+      "Click Enroll for free",
+      "If the account setup page appears, choose Learner, enter \"Ada Test\" as full name, click Create my account, then click Enroll for free again",
+      "Answer every question of the pre course evaluation by choosing the first option",
+      "Click Submit evaluation"
+    ],
+    "expected": "A score in percent appears for the pre course evaluation and the outline shows the lesson \"Set up flash alerts and vibration\" as open."
+  },
+  {
+    "name": "Unknown certificate code shows an error",
+    "viewport": "desktop",
+    "covers": [
+      "GET /api/certificates/:id not found handling",
+      "certificate verification form"
+    ],
+    "description": "Verifies that checking a certificate code that does not exist shows a clear error instead of a certificate.",
+    "steps": [
+      "Click Check a certificate in the footer",
+      "Type \"not-a-real-code\" in the Certificate code field",
+      "Click Check code"
+    ],
+    "expected": "A visible error says no certificate matches this code and no certificate is displayed."
+  },
+  {
+    "name": "Filter the library by subject and open a library course",
+    "viewport": "desktop",
+    "covers": [
+      "GET /api/courses with category filter and pagination",
+      "library course detail from the 1,000 course outline",
+      "subject rail counts"
+    ],
+    "description": "Verifies the library subject filter narrows the catalogue and a library course page shows three modules and the final evaluation.",
+    "steps": [
+      "Click Courses in the main navigation",
+      "Click \"Building trades and repairs\" in the subject list",
+      "Click the first course card"
+    ],
+    "expected": "The course page shows \"By EdeafyX Academy\", the category chip \"Building trades and repairs\", Module 1, Module 2 and Module 3, and a \"Final evaluation\" step."
+  },
+  {
+    "name": "Open the community feed",
+    "viewport": "mobile",
+    "covers": [
+      "GET /api/community/posts feed",
+      "community topics filter",
+      "realtime subscription setup"
+    ],
+    "description": "Verifies the community page loads for a visitor with topic filters and a sign in prompt for posting.",
+    "steps": [
+      "Tap Community in the bottom tab bar",
+      "Tap the \"Jobs and work\" topic"
+    ],
+    "expected": "The page heading \"Meet, ask and share\" is visible, the \"Jobs and work\" topic is selected, and a prompt to sign in to post is shown."
+  },
+  {
+    "name": "Ask DX a question",
+    "viewport": "desktop",
+    "covers": [
+      "POST /api/dx/guest assistant reply",
+      "DX course suggestions and sign links"
+    ],
+    "description": "Verifies a visitor can open DX and get a reply to a question.",
+    "steps": [
+      "Click the Ask DX button in the bottom right corner",
+      "Type \"Which course helps me write a CV?\" in the message box",
+      "Press Enter and wait up to 20 seconds"
+    ],
+    "expected": "A reply from DX appears below the question in the DX panel."
+  }
+]

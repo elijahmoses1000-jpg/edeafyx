@@ -1,0 +1,5 @@
+node_modules
+dist
+.env*
+# Holds your Sign-Speak publishable key. Copy signspeak.example.json here.
+public/signspeak.json
